@@ -1,0 +1,11 @@
+---
+import { publication } from '../publication.mjs';
+export function getStaticPaths() {
+  return [...publication.pages.map(page => page.path), ...publication.aliases.keys()].map(path => ({
+    params:{route:path.slice(1,-1)||undefined},props:{path}
+  }));
+}
+const target = publication.aliases.get(Astro.props.path);
+if (target) return Astro.redirect(target, 301);
+return new Response(publication.getPage(Astro.props.path).html(), {headers:{'Content-Type':'text/html; charset=utf-8'}});
+---
