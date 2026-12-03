@@ -102,6 +102,10 @@ function selected(all,paths,count,exclude=[]) {
 }
 function hero(articles) {
   if(!articles.length) return '';
+  if(articles.length===1){
+    const a=articles[0];
+    return '<article class="h-solo"><a href="'+escape(a.path)+'">'+photo(a.image,'',true,true)+'<div>'+chip(a)+'<h2>'+escape(a.title)+'</h2>'+meta(a)+'<p>'+escape(excerpt(a,220))+'</p></div></a></article>';
+  }
   const inputs=articles.map((a,i)=>'<input type="radio" class="h-visually-hidden h-index-'+i+'" id="h-radio-'+i+'" name="h-hero" aria-label="'+escape(a.title)+'"'+(i===0?' checked':'')+'>').join('');
   const slides=articles.map((a,i)=>{
     function flank(delta) {
@@ -116,7 +120,8 @@ function hero(articles) {
 }
 function features(articles) {
   if(!articles.length)return '';
-  return '<section class="h-features"><div class="h-section-head"><h2>Destacats</h2></div><div class="h-feature-grid">'+articles.map(a=>'<article><a class="h-feature" href="'+escape(a.path)+'">'+photo(a.image,'h-feature-image',false,true)+'<div class="h-feature-text">'+meta(a)+'<h3>'+escape(a.title)+'</h3></div></a><p class="h-features-intro">'+escape(excerpt(a,195))+'</p></article>').join('')+'</div></section>';
+  return '<section class="h-features"><div class="h-section-head"><h2>Destacats</h2></div><div class="h-feature-grid">'+articles.map(a=>a.image?.src?'<article><a class="h-feature" href="'+escape(a.path)+'">'+photo(a.image,'h-feature-image',false,true)+'<div class="h-feature-text">'+meta(a)+'<h3>'+escape(a.title)+'</h3></div></a><p class="h-features-intro">'+escape(excerpt(a,195))+'</p></article>':
+    '<article class="h-feature-type"><p class="h-category-label">'+escape(genre(a))+'</p><h3><a href="'+escape(a.path)+'">'+escape(a.title)+'</a></h3>'+meta(a)+'<p>'+escape(excerpt(a,220))+'</p></article>').join('')+'</div></section>';
 }
 function line(a) {
   return '<article class="h-line'+(a.image?'':' no-img')+'">'+(a.image?'<a href="'+escape(a.path)+'" tabindex="-1" aria-hidden="true">'+photo(a.image,'',false,true)+'</a>':'')+'<div><h3><a href="'+escape(a.path)+'">'+escape(a.title)+'</a></h3>'+meta(a)+'</div></article>';
@@ -129,8 +134,9 @@ function sectionBlock(section,articles) {
     '<div>'+more.map(line).join('')+'</div></div></section>';
 }
 function home(ctx) {
-  const leads=selected(ctx.all,ctx.featuredPaths || historicalLeads,3);
-  const featured=selected(ctx.all,ctx.featuredPaths?.slice(1) || historicalFeatures,3);
+  const candidates=ctx.featuredPaths?.map(path=>ctx.all.find(a=>a.path===path)).filter(Boolean);
+  const leads=candidates?candidates.filter(a=>a.image?.src).slice(0,3):selected(ctx.all.filter(a=>a.image?.src),historicalLeads,3);
+  const featured=candidates?candidates.filter(a=>a!==leads[0]):selected(ctx.all,historicalFeatures,3);
   const blocks=sections.map(s=>sectionBlock(s,(ctx.categories.get(s.slug)?.articles??[]).slice(0,5))).join('');
   return '<div class="h-wrap h-home"><h1 class="h-visually-hidden">La Tecnòloga, portada</h1>'+hero(leads)+features(featured)+columns(ctx,blocks+'<p><a href="/hemeroteca/">Llegeix totes les peces de l’hemeroteca</a></p>')+'</div>';
 }
@@ -147,8 +153,10 @@ function articlePage(ctx,a) {
   // Les peces noves poden portar la fotografia dins d'un bloc amb el seu peu.
   const standalonePhoto=a.image && !(a.historical===false && a.bodyHtml.includes('src="'+escape(a.image.src)+'"'));
   const picture=standalonePhoto?'<figure class="h-lead-img">'+photo(a.image,'',true)+(a.image.credit?'<figcaption>'+escape(a.image.credit)+'</figcaption>':'')+'</figure>':'';
-  const lead = a.historical===false && intro(a) ? '<p class="h-story-lead">'+escape(intro(a))+'</p>' : '';
-  return pageContent(ctx,'<article lang="'+escape(a.language || 'ca')+'">'+head(a.title,'',links)+meta(a)+lead+picture+'<div class="h-prose">'+a.bodyHtml+'</div>'+
+  const recent=a.historical===false;
+  const brief=recent && a.brief ? '<section class="h-brief"><h2>En dues frases</h2><p>'+escape(a.brief)+'</p></section>' : '';
+  const lead=recent && !a.subtitle && !brief && intro(a)?'<p class="h-story-lead">'+escape(intro(a))+'</p>':'';
+  return pageContent(ctx,'<article lang="'+escape(a.language || 'ca')+'">'+head(a.title,recent?a.subtitle:'',links)+meta(a)+brief+lead+picture+'<div class="h-prose">'+a.bodyHtml+'</div>'+
     (topics.length?'<section class="h-article-tags"><h2>Temes</h2>'+topicLinks(topics)+'</section>':'')+'</article>');
 }
 function listCard(a) {
@@ -176,10 +184,9 @@ function temporalIndex(groups) {
 /** Fitxes de catàleg versionades. bodyHtml prové només de l'importador sanejat o del renderitzador CMS. */
 export function buildPages(articles,options={}) {
   const all=[...articles].sort((a,b)=>b.date.localeCompare(a.date)||a.path.localeCompare(b.path));
-  const historical=all.filter(a=>a.historical!==false);
   const categories=groupByTag(all,'categories');
   const topics=groupByTag(all,'topics');
-  const monthKeys=[...new Set(historical.map(a=>a.date.slice(0,7)))].sort().reverse();
+  const monthKeys=[...new Set(all.map(a=>a.date.slice(0,7)))].sort().reverse();
   const years=[...new Set(monthKeys.map(m=>m.slice(0,4)))];
   const ctx={all,categories,topics,months:monthKeys,menuTopics:menuTopics.map(s=>topics.get(s)).filter(Boolean),
     featuredPaths:options.featuredPaths,bruixolaURL:options.bruixolaURL || 'https://29n.tecnologa.cat',
@@ -202,9 +209,9 @@ export function buildPages(articles,options={}) {
   }
   add('/','Portada',slogan,()=>home(ctx));
   listing('/','Totes les peces',all,{from:2});
-  listing('/hemeroteca/','Hemeroteca',historical,{archiveIndex:true});
-  for(const year of years)listing('/'+year+'/','Hemeroteca de '+year,historical.filter(a=>a.date.startsWith(year)));
-  for(const month of monthKeys)listing('/'+month.replace('-','/')+'/','Hemeroteca · '+monthText(month),historical.filter(a=>a.date.startsWith(month)));
+  listing('/hemeroteca/','Hemeroteca',all,{archiveIndex:true});
+  for(const year of years)listing('/'+year+'/','Hemeroteca de '+year,all.filter(a=>a.date.startsWith(year)));
+  for(const month of monthKeys)listing('/'+month.replace('-','/')+'/','Hemeroteca · '+monthText(month),all.filter(a=>a.date.startsWith(month)));
   for(const section of sections)if(!categories.has(section.slug))categories.set(section.slug,{...section,articles:[]});
   for(const cat of categories.values())listing(categoryPath(cat.slug),cat.label,cat.articles);
   const byLabel=[...topics.values()].sort((a,b)=>sortLabels.compare(a.label,b.label));

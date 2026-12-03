@@ -57,5 +57,5 @@ export function createPublication(articles, options = {}) {
     if (!path.endsWith('/') && index.has(path+'/')) return path+'/';
     return null;
   }
-  return {pages, aliases, getPage: path => index.get(path), feed, sitemap, redirect};
+  return {articleCount: articles.length, pages, aliases, getPage: path => index.get(path), feed, sitemap, redirect};
 }

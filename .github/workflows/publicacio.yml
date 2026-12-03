@@ -1,0 +1,41 @@
+name: Publicació de la revista
+on:
+  push:
+    branches: [master]
+    paths: ['_revista/publicacio.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: revista-produccio
+  cancel-in-progress: false
+jobs:
+  publica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: master
+      - run: |
+          node _revista/desplega.mjs
+          python3 _revista/retira-feeds.py
+      - name: Desa la revista i desplega a Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m 'Regenera les pàgines de la revista'
+            git push origin HEAD:master
+          fi
+          gh api --method POST repos/LaTecnologa/web/pages/builds > /dev/null
+      - name: Comprova la versió que serveix tecnologa.cat
+        run: |
+          for i in {1..60}; do
+            if curl -fsSL "https://tecnologa.cat/publicacio.json?build=$GITHUB_RUN_ID-$i" | cmp -s publicacio.json -; then exit 0; fi
+            sleep 10
+          done
+          exit 1
