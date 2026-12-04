@@ -156,7 +156,7 @@ function articlePage(ctx,a) {
   const recent=a.historical===false;
   const brief=recent && a.brief ? '<section class="h-brief"><h2>En dues frases</h2><p>'+escape(a.brief)+'</p></section>' : '';
   const lead=recent && !a.subtitle && !brief && intro(a)?'<p class="h-story-lead">'+escape(intro(a))+'</p>':'';
-  return pageContent(ctx,'<article lang="'+escape(a.language || 'ca')+'">'+head(a.title,recent?a.subtitle:'',links)+meta(a)+brief+lead+picture+'<div class="h-prose">'+a.bodyHtml+'</div>'+
+  return pageContent(ctx,'<article lang="'+escape(a.language || 'ca')+'">'+head(a.title,recent?a.subtitle:'',links)+meta(a)+brief+lead+picture+'<div class="h-prose'+(recent?' h-prose-editorial':'')+'">'+a.bodyHtml+'</div>'+
     (topics.length?'<section class="h-article-tags"><h2>Temes</h2>'+topicLinks(topics)+'</section>':'')+'</article>');
 }
 function listCard(a) {

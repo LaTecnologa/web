@@ -10,7 +10,7 @@ function blockHTML(b) {
     const rows=b.rows.map(row=>'<tr><th scope="row">'+e(row.label)+'</th><td>'+e(row.value)+'</td></tr>');
     return '<table><caption>'+e(b.title)+'</caption><thead><tr><th>Observació</th><th>'+e(b.unit)+'</th></tr></thead><tbody>'+rows.join('')+'</tbody></table><p>Font: '+linkedText(b.source)+'</p>';
   }
-  const tag={paragraph:'p',heading:'h2',quote:'blockquote'}[b.type];
+  const tag={paragraph:'p',heading:'h2',subheading:'h3',quote:'blockquote'}[b.type];
   return '<'+tag+'>'+linkedText(b.text)+'</'+tag+'>';
 }
 
