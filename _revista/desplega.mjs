@@ -2,7 +2,8 @@
 import {readFile, writeFile, mkdir, unlink} from 'node:fs/promises';
 import {dirname} from 'node:path';
 import {createHash} from 'node:crypto';
-import {publication,receipt} from './src/publication.mjs';
+import {imatgesTargetes} from './imatges-targetes.mjs';
+import {articles,publication,receipt} from './src/publication.mjs';
 import {escapeText} from './packages/hemeroteca/publication.mjs';
 import snapshot from './publicacio.json' with {type:'json'};
 
@@ -27,10 +28,11 @@ for (const [path,data] of Object.entries(snapshot.media)) {
   if (path!=='/media/'+createHash('sha256').update(bytes).digest('hex')) throw Error('Imatge malmesa.');
   add(path,bytes);
 }
+for await (const [path,jpeg] of imatgesTargetes(articles,snapshot.media)) files.set(path.slice(1),jpeg);
 const inventory='_revista/fitxers-gestionats.json';
 const previous=JSON.parse(await readFile(inventory,'utf8'));
 for (const name of previous) {
-  if (!/^(?:[\w%-]+\/)*(?:index\.html|[\w%-]+\.xml)$|^media\/[a-f0-9]{64}$/.test(name)) throw Error('Inventari invàlid.');
+  if (!/^(?:[\w%-]+\/)*(?:index\.html|[\w%-]+\.xml)$|^media\/[a-f0-9]{64}$|^targetes\/[a-f0-9]{64}\.jpg$/.test(name)) throw Error('Inventari invàlid.');
   if (!files.has(name)) await unlink(name).catch(e=>{if(e.code!=='ENOENT')throw e;});
 }
 for(const [name,data] of files) {

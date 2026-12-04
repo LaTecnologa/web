@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { cp, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
@@ -10,9 +11,11 @@ test('publica una peça amb seccions i subapartats i la incorpora als índexs', 
   t.after(() => rm(root, { recursive: true, force: true }));
   const builder = join(root, '_revista');
   await mkdir(join(builder, 'content'), { recursive: true });
-  for (const name of ['packages', 'src', 'desplega.mjs']) {
+  for (const name of ['packages', 'src', 'desplega.mjs', 'imatges-targetes.mjs', 'targeta.php']) {
     await cp(new URL('../' + name, import.meta.url), join(builder, name), { recursive: true });
   }
+  await mkdir(join(root, 'marca'));
+  await cp(new URL('../../marca/capcalera.png', import.meta.url), join(root, 'marca/capcalera.png'));
   const path = '/articles/peca-de-prova/';
   const article = {
     id: 'prova', revisionId: 'v1', slug: 'peca-de-prova', genre: 'A fons',
@@ -36,4 +39,38 @@ test('publica una peça amb seccions i subapartats i la incorpora als índexs', 
   const receipt = JSON.parse(await readFile(join(root, 'publicacio.json'), 'utf8'));
   assert.equal(receipt.id, snapshot.id);
   assert.deepEqual(receipt.rows, [{ path, title: article.title }]);
+
+  await t.test('genera les targetes de marca i de peça i en retira les que deixen de publicar-se', async () => {
+    async function cardImage(pagePath) {
+      const html = await readFile(join(root, pagePath, 'index.html'), 'utf8');
+      const head = html.split('</head>')[0];
+      const url = new URL(head.match(/<meta property="og:image" content="([^"]+)">/)[1]);
+      assert.equal(url.origin, 'https://tecnologa.cat');
+      assert.match(url.pathname, /^\/targetes\/[a-f0-9]{64}\.jpg$/);
+      assert.ok(head.includes('<meta name="twitter:image" content="' + url.href + '">'));
+      const bytes = await readFile(join(root, url.pathname));
+      assert.deepEqual([...bytes.subarray(0, 3)], [255, 216, 255]);
+      return url.pathname;
+    }
+    const brand = await cardImage('/');
+    assert.equal(await cardImage(path), brand);
+
+    const base64 = 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGOQM3IDAAEIAJdlV1jTAAAAAElFTkSuQmCC';
+    const src = '/media/' + createHash('sha256').update(Buffer.from(base64,'base64')).digest('hex');
+    article.blocks.push({type:'image',src,alt:'Fotografia de prova',credit:'Redacció'});
+    snapshot.media[src] = base64;
+    await writeFile(join(builder, 'publicacio.json'), JSON.stringify(snapshot));
+    execFileSync(process.execPath, ['_revista/desplega.mjs'], { cwd: root });
+    const featured = await cardImage(path);
+    assert.notEqual(featured, brand);
+    assert.equal(await cardImage('/'), brand);
+
+    snapshot.articles = [];
+    snapshot.featured = [];
+    snapshot.media = {};
+    await writeFile(join(builder, 'publicacio.json'), JSON.stringify(snapshot));
+    execFileSync(process.execPath, ['_revista/desplega.mjs'], { cwd: root });
+    await assert.rejects(readFile(join(root, featured)), {code:'ENOENT'});
+    assert.equal(await cardImage('/'), brand);
+  });
 });

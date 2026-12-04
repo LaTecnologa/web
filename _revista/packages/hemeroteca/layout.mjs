@@ -1,3 +1,5 @@
+import {archiveURL} from '../editorial/schema.mjs';
+import {marca, rutaTargeta} from './targetes.mjs';
 import { styles } from './styles.mjs';
 import { infoPages, consentPanel } from './info.mjs';
 
@@ -76,9 +78,17 @@ function footer() {
     '<section><h2>Segueix-nos</h2><ul class="h-foot-links"><li><a href="https://x.com/latecnologa">X</a></li><li><a href="https://www.instagram.com/latecnologa/">Instagram</a></li><li><a href="/rss.xml">Canal RSS</a></li><li><a href="/qui-som/">Qui som?</a></li><li><a href="mailto:redaccio@tecnologa.cat">redaccio@tecnologa.cat</a></li></ul></section></div>'+
     '<div class="h-foot-floor"><div class="h-wrap"><span>© La Tecnòloga</span><a href="/avis-legal/">Avís legal</a><a href="/privacitat/">Privacitat</a><a href="/politica-de-galetes/">Política de galetes</a><a href="/politica-de-galetes/#preferencies" data-cookie-settings>Configura les galetes</a></div></div></footer>';
 }
-function documentPage(ctx,path,title,description,content) {
+function imageMetadata(image) {
+  const url = new URL(rutaTargeta(image.src),archiveURL).href;
+  const alt = escape(image.alt);
+  return '<meta property="og:image" content="'+url+'"><meta property="og:image:type" content="image/jpeg">'+
+    '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'+
+    '<meta property="og:image:alt" content="'+alt+'"><meta name="twitter:card" content="summary_large_image">'+
+    '<meta name="twitter:image" content="'+url+'"><meta name="twitter:image:alt" content="'+alt+'">';
+}
+function documentPage(ctx,path,title,description,content,image) {
   const label=title==='Portada'?'La Tecnòloga · '+slogan:escape(title)+' · La Tecnòloga';
-  return '<!doctype html><html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+label+'</title><meta name="description" content="'+escape(description || slogan)+'"><meta property="og:title" content="'+label+'"><meta property="og:description" content="'+escape(description || slogan)+'"><link rel="alternate" type="application/rss+xml" href="/rss.xml" title="RSS de La Tecnòloga"><style>'+styles+'</style></head><body><a class="h-skip" href="#contingut">Salta al contingut</a>'+header(path,ctx.menuTopics)+'<main id="contingut">'+content+'</main>'+footer()+consentPanel(ctx.consent)+'</body></html>';
+  return '<!doctype html><html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+label+'</title><meta name="description" content="'+escape(description || slogan)+'"><meta property="og:title" content="'+label+'"><meta property="og:description" content="'+escape(description || slogan)+'">'+(image ? imageMetadata(image) : '')+'<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="RSS de La Tecnòloga"><style>'+styles+'</style></head><body><a class="h-skip" href="#contingut">Salta al contingut</a>'+header(path,ctx.menuTopics)+'<main id="contingut">'+content+'</main>'+footer()+consentPanel(ctx.consent)+'</body></html>';
 }
 function topicLinks(topics) {
   return '<ul class="h-pills">'+topics.map(t=>'<li><a href="'+topicPath(t.slug)+'">'+escape(t.label)+'</a></li>').join('')+'</ul>';
@@ -192,9 +202,9 @@ export function buildPages(articles,options={}) {
     featuredPaths:options.featuredPaths,bruixolaURL:options.bruixolaURL || 'https://29n.tecnologa.cat',
     consent:{measurementId:options.measurementId??'',publicSite:options.publicSite===true}};
   const pages=new Map();
-  function add(path,title,description,render) {
+  function add(path,title,description,render,image) {
     if(pages.has(path))throw new Error('Ruta de revista duplicada: '+path);
-    pages.set(path,{path,title,html:()=>documentPage(ctx,path,title,description,render())});
+    pages.set(path,{path,title,html:()=>documentPage(ctx,path,title,description,render(),image)});
   }
   function listing(path,title,items,{archiveIndex=false,from=1}={}) {
     const size=10,last=Math.max(1,Math.ceil(items.length/size));
@@ -207,7 +217,7 @@ export function buildPages(articles,options={}) {
         '<div>'+pageItems.map(listCard).join('')+'</div>'+pager(path,current,last)));
     }
   }
-  add('/','Portada',slogan,()=>home(ctx));
+  add('/','Portada',slogan,()=>home(ctx),marca);
   listing('/','Totes les peces',all,{from:2});
   listing('/hemeroteca/','Hemeroteca',all,{archiveIndex:true});
   for(const year of years)listing('/'+year+'/','Hemeroteca de '+year,all.filter(a=>a.date.startsWith(year)));
@@ -226,7 +236,7 @@ export function buildPages(articles,options={}) {
     const pieces = all.filter(article => article.byline === name || (slug === 'luis-montero' && article.byline === 'Luis Montero (prefaci)'));
     if (pieces.length) listing('/author/'+slug+'/', name, pieces);
   }
-  for(const a of all)add(a.path,a.title,intro(a),()=>articlePage(ctx,a));
+  for(const a of all)add(a.path,a.title,intro(a),()=>articlePage(ctx,a),a.image?.src ? a.image : marca);
   for(const [path,info] of Object.entries(infoPages(options.publicSite === true)))add(path,info.title,info.title,()=>pageContent(ctx,head(info.title)+'<div class="h-prose">'+info.html+'</div>'));
   return [...pages.values()];
 }

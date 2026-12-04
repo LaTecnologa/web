@@ -9,7 +9,7 @@ const paths = new Set([...historical.map(a => a.path), ...snapshot.articles.map(
 const current = snapshot.articles.map(article => card(article.related ? {
   ...article, related: article.related.filter(link => paths.has(link.href))
 } : article));
-const articles = [...current, ...historical];
+export const articles = [...current, ...historical];
 if (paths.size !== articles.length || !snapshot.featured.every(path => paths.has(path))) {
   throw new Error('La selecció conté adreces duplicades o desconegudes.');
 }
