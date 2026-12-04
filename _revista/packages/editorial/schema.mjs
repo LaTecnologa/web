@@ -33,6 +33,7 @@ export function validateBlock(block) {
   switch (block?.type) {
     case 'paragraph':
     case 'heading':
+    case 'subheading':
     case 'quote':
       shape(block, ['type', 'text']);
       words(block.text, 'text');
