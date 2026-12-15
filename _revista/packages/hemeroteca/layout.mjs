@@ -88,7 +88,7 @@ function imageMetadata(image) {
 }
 function documentPage(ctx,path,title,description,content,image) {
   const label=title==='Portada'?'La Tecnòloga · '+slogan:escape(title)+' · La Tecnòloga';
-  return '<!doctype html><html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+label+'</title><meta name="description" content="'+escape(description || slogan)+'"><meta property="og:title" content="'+label+'"><meta property="og:description" content="'+escape(description || slogan)+'">'+(image ? imageMetadata(image) : '')+'<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="RSS de La Tecnòloga"><style>'+styles+'</style></head><body><a class="h-skip" href="#contingut">Salta al contingut</a>'+header(path,ctx.menuTopics)+'<main id="contingut">'+content+'</main>'+footer()+consentPanel(ctx.consent)+'</body></html>';
+  return '<!doctype html><html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+label+'</title><meta name="description" content="'+escape(description || slogan)+'"><meta property="og:title" content="'+label+'"><meta property="og:description" content="'+escape(description || slogan)+'">'+(image ? imageMetadata(image) : '')+'<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="RSS de La Tecnòloga"><style>'+styles+(path==='/'?carouselStyles(ctx.home?.groups[0].slots.length??3):'')+'</style></head><body><a class="h-skip" href="#contingut">Salta al contingut</a>'+header(path,ctx.menuTopics)+'<main id="contingut">'+content+'</main>'+footer()+consentPanel(ctx.consent)+'</body></html>';
 }
 function topicLinks(topics) {
   return '<ul class="h-pills">'+topics.map(t=>'<li><a href="'+topicPath(t.slug)+'">'+escape(t.label)+'</a></li>').join('')+'</ul>';
@@ -109,6 +109,13 @@ function chip(article) {
 function selected(all,paths,count,exclude=[]) {
   const first=paths.map(path=>all.find(a=>a.path===path)).filter(Boolean);
   return [...new Set([...first,...all])].filter(a=>!exclude.includes(a.path)).slice(0,count);
+}
+function carouselStyles(count) {
+  return Array.from({length:count},(_,i)=>
+    '.h-index-'+i+':checked~.h-slides .h-slide-'+i+'{display:grid}'+
+    '.h-index-'+i+':checked~.h-dots label[for=h-radio-'+i+']:before{background:var(--accent)}'+
+    '.h-index-'+i+':focus-visible~.h-dots label[for=h-radio-'+i+']{outline:3px solid #1670a8}'
+  ).join('');
 }
 function hero(articles) {
   if(!articles.length) return '';
@@ -144,10 +151,20 @@ function sectionBlock(section,articles) {
     '<div>'+more.map(line).join('')+'</div></div></section>';
 }
 function home(ctx) {
-  const candidates=ctx.featuredPaths?.map(path=>ctx.all.find(a=>a.path===path)).filter(Boolean);
-  const leads=candidates?candidates.filter(a=>a.image?.src).slice(0,3):selected(ctx.all.filter(a=>a.image?.src),historicalLeads,3);
-  const featured=candidates?candidates.filter(a=>a!==leads[0]):selected(ctx.all,historicalFeatures,3);
-  const blocks=sections.map(s=>sectionBlock(s,(ctx.categories.get(s.slug)?.articles??[]).slice(0,5))).join('');
+  let leads,featured,blocks;
+  if(ctx.home) {
+    const byPath=new Map(ctx.all.map(a=>[a.path,a]));
+    const pieces=group=>group.slots.map(slot=>byPath.get(slot.path)).filter(Boolean);
+    const [opening,highlights,...rest]=ctx.home.groups;
+    leads=pieces(opening);
+    featured=pieces(highlights);
+    blocks=rest.map(group=>sectionBlock(sections.find(s=>s.slug===group.slug),pieces(group))).join('');
+  } else {
+    const candidates=ctx.featuredPaths?.map(path=>ctx.all.find(a=>a.path===path)).filter(Boolean);
+    leads=candidates?candidates.filter(a=>a.image?.src).slice(0,3):selected(ctx.all.filter(a=>a.image?.src),historicalLeads,3);
+    featured=candidates?candidates.filter(a=>a!==leads[0]):selected(ctx.all,historicalFeatures,3);
+    blocks=sections.map(s=>sectionBlock(s,(ctx.categories.get(s.slug)?.articles??[]).slice(0,5))).join('');
+  }
   return '<div class="h-wrap h-home"><h1 class="h-visually-hidden">La Tecnòloga, portada</h1>'+hero(leads)+features(featured)+columns(ctx,blocks+'<p><a href="/hemeroteca/">Llegeix totes les peces de l’hemeroteca</a></p>')+'</div>';
 }
 function head(title,description='',crumb='') {
@@ -199,7 +216,7 @@ export function buildPages(articles,options={}) {
   const monthKeys=[...new Set(all.map(a=>a.date.slice(0,7)))].sort().reverse();
   const years=[...new Set(monthKeys.map(m=>m.slice(0,4)))];
   const ctx={all,categories,topics,months:monthKeys,menuTopics:menuTopics.map(s=>topics.get(s)).filter(Boolean),
-    featuredPaths:options.featuredPaths,bruixolaURL:options.bruixolaURL || 'https://29n.tecnologa.cat',
+    home:options.home,featuredPaths:options.featuredPaths,bruixolaURL:options.bruixolaURL || 'https://29n.tecnologa.cat',
     consent:{measurementId:options.measurementId??'',publicSite:options.publicSite===true}};
   const pages=new Map();
   function add(path,title,description,render,image) {

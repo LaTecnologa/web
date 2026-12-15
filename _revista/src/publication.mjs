@@ -19,5 +19,6 @@ export const receipt = {
 };
 export const publication = createPublication(articles, {
   publicSite: true, measurementId: 'G-JC52C3P30K',
+  home: snapshot.home,
   featuredPaths: snapshot.featured.length ? snapshot.featured : undefined
 });
