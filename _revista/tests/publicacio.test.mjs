@@ -73,4 +73,26 @@ test('publica una peça amb seccions i subapartats i la incorpora als índexs', 
     await assert.rejects(readFile(join(root, featured)), {code:'ENOENT'});
     assert.equal(await cardImage('/'), brand);
   });
+
+  await t.test('respecta les quatre destacades i el seu ordre entre dinou rutes', async () => {
+    const articles = Array.from({length:19}, (_, i) => ({
+      ...article, id:'p'+i, revisionId:'r'+i, slug:'peca-'+i, title:'Peça '+i,
+      blocks:[{type:'paragraph', text:'Cos de prova.'}]
+    }));
+    const featured = articles.map(a => '/articles/'+a.slug+'/');
+    const group = (slug, paths) => ({slug, slots:paths.map(path => ({path}))});
+    const selected = [featured[6], featured[3], featured[5], featured[4]];
+    const home = {groups:[
+      group('carousel', featured.slice(0,3)), group('featured', selected),
+      group('a-fons', featured.slice(7))
+    ]};
+    await writeFile(join(builder, 'publicacio.json'), JSON.stringify({
+      id:'portada', articles, featured, home, withdrawn:[], media:{}
+    }));
+    execFileSync(process.execPath, ['_revista/desplega.mjs'], {cwd:root});
+    const html = await readFile(join(root, 'index.html'), 'utf8');
+    const block = html.split('<section class="h-features">')[1].split('</section>')[0];
+    assert.deepEqual([...block.matchAll(/href="(.*?)"/g)].map(m => m[1]), selected);
+    assert.match(html, /property="og:image"/);
+  });
 });
