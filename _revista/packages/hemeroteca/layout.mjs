@@ -1,3 +1,4 @@
+import {adventPath,adventTitle,adventPromo,adventPage} from './advent.mjs';
 import {archiveURL} from '../editorial/schema.mjs';
 import {marca, rutaTargeta} from './targetes.mjs';
 import { styles } from './styles.mjs';
@@ -94,8 +95,9 @@ function topicLinks(topics) {
   return '<ul class="h-pills">'+topics.map(t=>'<li><a href="'+topicPath(t.slug)+'">'+escape(t.label)+'</a></li>').join('')+'</ul>';
 }
 function sidebar(ctx) {
-  return '<aside class="h-side" aria-label="Més de La Tecnòloga"><section><h2>Brúixola electoral</h2>'+
-    '<a class="h-banner" href="'+escape(ctx.bruixolaURL)+'"><span class="h-needle" aria-hidden="true"></span><strong>Brúixola 29N</strong><span class="h-banner-sub">Consulta i compara les propostes electorals.</span><span class="h-banner-action">Obre la Brúixola</span></a></section>'+
+  return '<aside class="h-side" aria-label="Més de La Tecnòloga">'+
+    (ctx.adventLink ? adventPromo() : ctx.bruixolaURL ? '<section><h2>Brúixola electoral</h2>'+
+    '<a class="h-banner" href="'+escape(ctx.bruixolaURL)+'"><span class="h-needle" aria-hidden="true"></span><strong>Brúixola 29N</strong><span class="h-banner-sub">Consulta i compara les propostes electorals.</span><span class="h-banner-action">Obre la Brúixola</span></a></section>' : '')+
     (ctx.menuTopics.length?'<section><h2>Temes</h2>'+topicLinks(ctx.menuTopics)+'</section>':'')+
     '<section><h2>Segueix La Tecnòloga</h2><ul class="h-sidelines"><li><a href="https://x.com/latecnologa">@latecnologa a X</a></li><li><a href="https://www.instagram.com/latecnologa/">La Tecnòloga a Instagram</a></li><li><a href="/rss.xml">Llegeix-nos per RSS</a></li></ul></section>'+
     (ctx.months.length?'<section><h2>Hemeroteca</h2><ul class="h-months">'+ctx.months.slice(0,4).map(m=>'<li><a href="/'+m.replace('-','/')+'/">'+escape(monthText(m))+'</a></li>').join('')+'</ul><a href="/hemeroteca/">Tota l’hemeroteca</a></section>':'')+'</aside>';
@@ -216,7 +218,7 @@ export function buildPages(articles,options={}) {
   const monthKeys=[...new Set(all.map(a=>a.date.slice(0,7)))].sort().reverse();
   const years=[...new Set(monthKeys.map(m=>m.slice(0,4)))];
   const ctx={all,categories,topics,months:monthKeys,menuTopics:menuTopics.map(s=>topics.get(s)).filter(Boolean),
-    home:options.home,featuredPaths:options.featuredPaths,bruixolaURL:options.bruixolaURL || 'https://29n.tecnologa.cat',
+    adventLink:options.adventLink || !!options.advent,home:options.home,featuredPaths:options.featuredPaths,bruixolaURL:options.bruixolaURL,
     consent:{measurementId:options.measurementId??'',publicSite:options.publicSite===true}};
   const pages=new Map();
   function add(path,title,description,render,image) {
@@ -234,6 +236,7 @@ export function buildPages(articles,options={}) {
         '<div>'+pageItems.map(listCard).join('')+'</div>'+pager(path,current,last)));
     }
   }
+  if(options.advent) add(adventPath,adventTitle,'Les filtracions de dades, els atacs i les vulnerabilitats del desembre de 2026, vistos des de Catalunya.',()=>adventPage(options.advent,escape),marca);
   add('/','Portada',slogan,()=>home(ctx),marca);
   listing('/','Totes les peces',all,{from:2});
   listing('/hemeroteca/','Hemeroteca',all,{archiveIndex:true});

@@ -1,0 +1,532 @@
+{
+  "days": {
+    "1": [
+      {
+        "title": "Chrome enceta el mes amb 229 correccions de seguretat",
+        "summary": "Google va anunciar que la versió 158 de Chrome resolia 229 problemes de seguretat a Windows, Mac i Linux. Entre els errors corregits n’hi havia de crítics. La xifra de correccions no indica quants atacs hi ha hagut.",
+        "local": "Si tens el navegador obert des de la Castanyada, comprova si hi ha cap actualització pendent i reinicia’l. Chrome torna a obrir les pestanyes habituals, però les d’incògnit no.",
+        "sources": [
+          {
+            "label": "Google · Actualització de Chrome de l’1 de desembre",
+            "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html"
+          },
+          {
+            "label": "Com s’actualitza Chrome a l’ordinador",
+            "url": "https://support.google.com/chrome/answer/95414?hl=ca"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "title": "Es filtra la llista de contactes del Govern andorrà",
+        "summary": "Marc Rossell, ministre de Funció Pública, va confirmar que els atacants havien obtingut els noms, cognoms i correus professionals de tota la plantilla del Govern andorrà. Segons el ministre, les nòmines van quedar fora de la filtració.",
+        "local": "L’endemà, el Govern va anunciar que renovaria les credencials i implantaria la verificació en dos passos per accedir als sistemes de l’Administració.",
+        "sources": [
+          {
+            "label": "El Periòdic d’Andorra · Compareixença del ministre",
+            "url": "https://elperiodic.ad/societat/govern-confirma-la-filtracio-de-noms-cognoms-i-correus-electronics-de-tots-els-treballadors-publics-arran-del-ciberatac/"
+          },
+          {
+            "label": "Govern d’Andorra · Mesures del 3 de desembre",
+            "url": "https://www.govern.ad/ca/w/el-govern-aprova-un-conjunt-de-mesures-urgents-per-reforcar-la-ciberseguretat-i-protegir-els-serveis-publics-digitals"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "title": "L’hotel et desitja bon pont. O això sembla",
+        "summary": "L’Agència de Ciberseguretat de Catalunya va alertar de missatges de WhatsApp que suplantaven hotels i apartaments. Els estafadors sabien el nom de l’hoste i les dates de l’estada. Amb l’excusa de confirmar la reserva, el feien anar a un web fals per demanar-li les dades bancàries.",
+        "local": "Si et diuen que perdràs l’habitació, comprova la reserva a l’aplicació oficial o truca al número que publica l’allotjament al seu web.",
+        "sources": [
+          {
+            "label": "Agència de Ciberseguretat de Catalunya · Frau amb reserves",
+            "url": "https://ciberseguretat.gencat.cat/ca/actualitat/alertes/2026/frau-whatsapp-reserva-allotjament"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "title": "Targetes regal amb saldo i sense poder-lo gastar",
+        "summary": "Intersolve va confirmar que tercers s’havien endut dades dels seus sistemes. L’empresa neerlandesa havia desconnectat la plataforma el dia 2. Els saldos es mantenien intactes, però els comerços no podien vendre ni bescanviar les targetes que hi gestionaven.",
+        "local": "Sleeping Money va comparar set botigues europees el dia 4. Al web francès CarteDirecte, vuit targetes constaven com a temporalment indisponibles. A l’espanyol TarjetaDirecta, cap de les 75 duia aquest avís.",
+        "sources": [
+          {
+            "label": "Intersolve · Cronologia de l’incident",
+            "url": "https://www.status.intersolve.com/incidents/8lsx6dnxvnfz"
+          },
+          {
+            "label": "Sleeping Money · Comparació de set botigues europees",
+            "url": "https://www.sleepingmoney.com/fr-fr/actualites/intersolve-cyberattaque-cartes-cadeaux/"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "title": "Un correu de MediaMarkt amb poc esperit nadalenc",
+        "summary": "Andalucía Información va publicar l’avís que MediaMarkt havia enviat a alguns clients arran d’un atac a un proveïdor. Segons la cadena, l’intrús podia haver vist noms i adreces electròniques. L’empresa va descartar que hi hagués dades bancàries o de targetes entre la informació exposada.",
+        "local": "Que un correu d’ofertes et saludi pel nom no garanteix que vingui de la botiga. Comprova l’oferta directament al web del comerç.",
+        "sources": [
+          {
+            "label": "Andalucía Información · L’avís de MediaMarkt",
+            "url": "https://www.andaluciainformacion.es/sociedad/ciberataque-proveedor-mediamarkt-expone-nombres-correos-electronicos-algunos-clientes/202612051012133558690.html"
+          },
+          {
+            "label": "Brechas.es · Quines dades hi havia en joc",
+            "url": "https://brechas.es/brecha/mediamarkt-2026-12-05/"
+          }
+        ]
+      }
+    ],
+    "6": [
+      {
+        "title": "Emperador demana 80 milions de dòlars a Nestlé",
+        "summary": "El grup Emperador va afirmar que havia robat dades de Nestlé i va exigir 80 milions de dòlars per no publicar-les. El 10 de desembre, la companyia va confirmar un accés indegut a dades de treballadors, consumidors i socis comercials, sense atribuir-ne l’autoria.",
+        "local": "Nestlé té la seu espanyola a Esplugues de Llobregat. La companyia no va precisar quantes persones de Catalunya hi havia entre les afectades.",
+        "sources": [
+          {
+            "label": "Malwarebytes · La reivindicació del 6 de desembre",
+            "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data"
+          },
+          {
+            "label": "Nestlé · Comunicat del 10 de desembre",
+            "url": "https://empresa.nestle.es/ca/sobre-nestle/te-interesa-saber/incidente-de-ciberseguridad"
+          },
+          {
+            "label": "3CatInfo · La seu d’Esplugues",
+            "url": "https://www.3cat.cat/3catinfo/preacord-per-reduir-lero-de-nestle-els-acomiadaments-passen-de-300-a-242-a-tot-lestat/noticia/3413340/"
+          }
+        ]
+      }
+    ],
+    "7": [
+      {
+        "title": "Les ambulàncies no fan pont",
+        "summary": "Crónica Global va revelar que un ciberatac havia obligat a coordinar a mà part del transport sanitari no urgent. El dia 9, el Sistema d’Emergències Mèdiques (SEM) va precisar que la intrusió s’havia produït a TUSGSAL, la matriu de Direxis.",
+        "local": "L’operador cobreix el Barcelonès Nord, el Maresme i els dos Vallesos. Segons el SEM, els trasllats van continuar i no hi havia constància que s’haguessin filtrat dades de pacients.",
+        "sources": [
+          {
+            "label": "Crónica Global · El seguiment de les ambulàncies",
+            "url": "https://www.cronicaglobal.cat/negocis/20261207/ciberatac-colpeja-empreses-dambulancies-catalunya-pont-constitucio/1003742818603_0.html"
+          },
+          {
+            "label": "Escudo Digital · Aclariments del SEM del 9 de desembre",
+            "url": "https://www.escudodigital.com/ciberseguridad/el-sem-acota-a-la-matriz-de-direxis-el-ciberataque-en-las-ambulancias-catalanas-y-descarta-danos-en-el-servicio.html"
+          }
+        ]
+      }
+    ],
+    "8": [
+      {
+        "title": "Microsoft apedaça una finestra que no tocava obrir",
+        "summary": "Microsoft ha publicat una actualització de seguretat per a .NET Framework. Una errada crítica, batejada com a NemesIIS, podia permetre que algú executés ordres a distància en un servidor web.",
+        "local": "Si la botiga en línia on compres els torrons fa servir aquest programari, el pedaç l’ha d’instal·lar qui manté el servidor. Actualitzar el teu navegador no resol aquesta fallada.",
+        "sources": [
+          {
+            "label": "Microsoft · Actualització del 8 de desembre",
+            "url": "https://support.microsoft.com/es-es/servicing/dotnetframework/microsoft-server/2022/2026/12/december-8-2026-5137284"
+          },
+          {
+            "label": "Microsoft · Seguiment dels errors d’ASP.NET i IIS",
+            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+          }
+        ]
+      }
+    ],
+    "9": [
+      {
+        "title": "L’Espanyol avisa la parròquia perica",
+        "summary": "La Grada ha publicat els detalls de l’avís que l’Espanyol envia als aficionats afectats pel robatori de dades de LaLiga del novembre. El club feia servir la plataforma atacada per registrar usuaris.",
+        "local": "El club diu que, a més del correu electrònic, en alguns casos també s’ha pogut filtrar el DNI. Si et demanen diners en nom de l’Espanyol, comprova-ho directament al web o a l’aplicació del club.",
+        "sources": [
+          {
+            "label": "La Grada · El correu de l’Espanyol als aficionats",
+            "url": "https://lagrada.org/espanyol-ciberataque-laliga-robo-datos-personales-socios-aficionados/"
+          },
+          {
+            "label": "LaLiga · Comunicat de l’11 de desembre",
+            "url": "https://www.laliga.com/noticias/laliga-ha-sido-victima-de-un-ciberataque-que-ha-afectado-a-datos-personales-de-aficionados"
+          }
+        ]
+      }
+    ],
+    "10": [
+      {
+        "title": "A Sorli, algú s’ha endut més que la compra",
+        "summary": "La cadena de supermercats Sorli ha anunciat que algú va copiar informació de dos servidors interns. Va detectar l’accés el 12 de novembre i el va denunciar als Mossos d’Esquadra el 7 de desembre.",
+        "local": "Entre les dades dels clients hi podria haver noms, mòbils, correus i, en alguns casos, el DNI o el NIE. Segons Sorli, les targetes de pagament i els comptes bancaris n’han quedat al marge.",
+        "sources": [
+          {
+            "label": "Sorli · Comunicat als clients del 10 de desembre",
+            "url": "https://www.sorli.com/ca/comunicat-sobre-un-acces-no-autoritzat-a-dades-personals/"
+          }
+        ]
+      }
+    ],
+    "11": [
+      {
+        "title": "HM Hospitales alerta d’una filtració de dades clíniques",
+        "summary": "El grup ha avisat els pacients que tercers han publicat a internet informació de les històries clíniques, números de DNI i dades de contacte. HM Hospitales diu que ho va saber el 4 de desembre.",
+        "local": "El grup gestiona, entre altres centres, l’Hospital HM Nou Delfos de Barcelona. L’avís no especifica quins centres tenen pacients afectats ni en dona cap xifra.",
+        "sources": [
+          {
+            "label": "HM Hospitales · Avís als pacients",
+            "url": "https://www.hmhospitales.com/comunicado-aviso-seguridad/"
+          },
+          {
+            "label": "Salamanca24horas · La notificació de l’11 de desembre",
+            "url": "https://www.salamanca24horas.com/local/incidente-seguridad-podria-haber-filtrado-historiales-medicos-pacientes-hm-hospitales"
+          },
+          {
+            "label": "HM Nou Delfos · Centre de Barcelona",
+            "url": "https://www.hmhospitales.com/hm-nou-delfos/ca/"
+          }
+        ]
+      },
+      {
+        "title": "Ryanair limita els canvis en les reserves afectades per un robatori de dades",
+        "summary": "Ryanair va confirmar a BleepingComputer que un atac a APEXX, un proveïdor de pagaments, havia exposat dades d’uns 500.000 passatgers. Entre la informació hi havia noms, dades de contacte i localitzadors de vols. Segons l’aerolínia, les dades de pagament en van quedar fora.",
+        "local": "Si has reservat un vol per Nadal i no pots fer-hi canvis per internet, consulta-ho amb la companyia. Ryanair va limitar les modificacions en línia de les reserves afectades per evitar que les manipulessin tercers.",
+        "sources": [
+          {
+            "label": "BleepingComputer · Notificacions i resposta de Ryanair",
+            "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+          }
+        ]
+      }
+    ],
+    "12": [
+      {
+        "title": "Un paquet de dades que SEUR no volia repartir",
+        "summary": "SEUR ha avisat que un incident al seu web per a empreses, SEUR Pro, pot haver exposat dades de contacte dels clients i informació sobre els enviaments. La companyia el dona per resolt i encara n’investiga l’abast.",
+        "local": "Si esperes els regals de l’amic invisible i et demanen que paguis per rebre’ls, consulta l’enviament directament al web de SEUR. Que el missatge encerti la teva adreça no vol dir que sigui autèntic.",
+        "sources": [
+          {
+            "label": "SEUR · Avís de seguretat del 12 de desembre",
+            "url": "https://www.seur.com/es/informacion-servicios/"
+          },
+          {
+            "label": "OpenSecurity · El correu als afectats",
+            "url": "https://www.opensecurity.es/seur-geopost-filtracion-datos-envios-vulnerabilidad-tercero/"
+          }
+        ]
+      }
+    ],
+    "13": [
+      {
+        "title": "Ciberatac a l’aplicació que vigila els ocells a les pistes",
+        "summary": "El grup Ven0m ha afirmat que té dades de 62 aeroports, entre els quals Orly i Charles de Gaulle, tots dos amb vols des del Prat. La xifra no s’ha pogut verificar.",
+        "local": "El 14 de desembre, l’empresa suïssa BTEE va confirmar una intrusió als sistemes del proveïdor de l’aplicació que registra, entre altres coses, les col·lisions amb ocells. Segons BTEE, l’incident no va afectar la seguretat dels vols.",
+        "sources": [
+          {
+            "label": "01net · La reivindicació del dia 13 i la resposta de BTEE",
+            "url": "https://www.01net.com/actualites/une-vague-de-cyberattaques-sans-precedent-le-prestataire-de-cdg-orly-et-60-autres-aeroports-confirme-avoir-ete-touche.html"
+          },
+          {
+            "label": "BTEE · Comunicat sobre l’aplicació AWHM",
+            "url": "https://fr.linkedin.com/posts/bteesa_communiqu%C3%A9-de-presse-btee-sa-activity-7538643847665582081-70Hy"
+          },
+          {
+            "label": "Aena · Destinacions des de Barcelona",
+            "url": "https://www.aena.es/ca/josep-tarradellas-barcelona-el-prat/aerolinies-i-destinacions/destinacions-aeropuerto.html"
+          }
+        ]
+      }
+    ],
+    "14": [
+      {
+        "title": "Redsys i la lletra petita del Black Friday",
+        "summary": "Redsys ha fet públic que el 30 de novembre va detectar un atac a la seva passarel·la de pagament. Podrien haver quedat exposats el número, la caducitat i el codi de seguretat d’unes 500.000 targetes en compres en línia en què els clients van teclejar aquestes dades.",
+        "local": "Si vas avançar els regals pels volts del Black Friday o del Cyber Monday, revisa els moviments del compte. Avisa el banc de seguida si hi veus cap càrrec que no reconeixes.",
+        "sources": [
+          {
+            "label": "3CatInfo sobre el comunicat de Redsys",
+            "url": "https://www.3cat.cat/3catinfo/ciberatac-a-redsys-amb-mig-milio-de-targetes-bancaries-afectades-en-ple-black-friday/noticia/3445340/"
+          },
+          {
+            "label": "Consells de l’Agència de Ciberseguretat de Catalunya",
+            "url": "https://ciberseguretat.gencat.cat/ca/actualitat/alertes/2026/ciberatac-a-redsys-exposa-dades-de-targetes-bancaries"
+          }
+        ]
+      }
+    ],
+    "15": [
+      {
+        "title": "Per pujar al metro, torna a sonar la xavalla",
+        "summary": "Un ciberatac a Nuek, la filial de pagaments d’Indra, va obligar l’empresa a aturar la plataforma. Des del dia 14 a la tarda, les màquines de Transports Metropolitans de Barcelona (TMB) i Ferrocarrils de la Generalitat de Catalunya (FGC) no acceptaven targetes bancàries.",
+        "local": "El dia 15 al vespre, Nuek va anunciar que havia restablert la plataforma. Al metro, el pagament amb targeta es va recuperar de manera progressiva. Nuek va dir que no havia trobat indicis de robatori de dades sensibles.",
+        "sources": [
+          {
+            "label": "3CatInfo i la resposta de TMB",
+            "url": "https://www.3cat.cat/3catinfo/una-incidencia-impedeix-pagar-amb-targeta-a-les-maquines-de-venda-de-bitllets-del-metro-i-dfgc/noticia/3445358/"
+          },
+          {
+            "label": "VilaWeb sobre els serveis afectats",
+            "url": "https://www.vilaweb.cat/noticies/ciberatac-indra-pagaments-electronics-organismes-publics/"
+          }
+        ]
+      },
+      {
+        "title": "El Firefox rep un pedaç per a les llistes",
+        "summary": "Mozilla ha corregit un error de gravetat alta en la part del Firefox que s’encarrega de mostrar les llistes i els comptadors de les pàgines web. L’avís identifica la versió 162.0.1 com la que resol el problema.",
+        "local": "La llista de Reis pot esperar. Si fas servir el Firefox a l’ordinador, comprova si tens actualitzacions pendents i reinicia el navegador si t’ho demana.",
+        "sources": [
+          {
+            "label": "Avís de seguretat de Mozilla",
+            "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/"
+          },
+          {
+            "label": "Com s’actualitza el Firefox",
+            "url": "https://support.mozilla.org/es/kb/actualizar-firefox-la-ultima-version"
+          }
+        ]
+      },
+      {
+        "title": "El cuc de NemesIIS passa de servidor en servidor",
+        "summary": "El dia 8, Microsoft va publicar una correcció per a NemesIIS. Avui ha advertit que ha detectat un cuc informàtic que aprofita aquesta fallada per propagar-se automàticament d’un servidor web vulnerable a un altre.",
+        "local": "Si tens una botiga en línia en plena campanya de Nadal i en tens el manteniment externalitzat, demana al proveïdor que et confirmi si el servidor està afectat i si hi ha aplicat l’actualització.",
+        "sources": [
+          {
+            "label": "Microsoft · Actualització de l’avís del 15 de desembre",
+            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+          },
+          {
+            "label": "La Tecnòloga · Com es propaga el cuc i què han detectat els investigadors",
+            "url": "https://tecnologa.cat/articles/nemesiis-explotacio-massiva-iis-aspnet/"
+          }
+        ]
+      }
+    ],
+    "16": [
+      {
+        "title": "Aena i les matrícules que podrien haver volat",
+        "summary": "Aena ha informat d’una intrusió detectada el dia 14. Als clients dels aparcaments els ha advertit que podrien haver quedat exposats noms, telèfons, adreces electròniques i matrícules. Els aeroports han continuat funcionant.",
+        "local": "Si has reservat aparcament al Prat i reps un SMS sobre la reserva, comprova-la directament al web d’Aena. Que al missatge hi surti la matrícula del cotxe no en garanteix l’origen.",
+        "sources": [
+          {
+            "label": "Comunicat d’Aena",
+            "url": "https://www.aena.es/es/prensa/comunicado-de-prensa-de-aena-del-16-12-2026.html"
+          },
+          {
+            "label": "3CatInfo sobre l’avís als clients",
+            "url": "https://www.3cat.cat/3catinfo/aena-alerta-dun-ciberatac-que-hauria-exposat-dades-dels-clients-dels-aparcaments-aeroportuaris/noticia/3445762/"
+          },
+          {
+            "label": "Recomanacions de l’Agència de Ciberseguretat de Catalunya",
+            "url": "https://ciberseguretat.gencat.cat/ca/actualitat/alertes/2026/filtracio-dades-Aena-exposa-informacio-personal-d-alguns-clients"
+          }
+        ]
+      },
+      {
+        "title": "Després de Redsys, qui avisa els clients?",
+        "summary": "El Banc d’Espanya ha demanat als emissors de targetes que prioritzin l’avís individual si hi ha un risc econòmic important. Encara que el banc no hagi detectat cap pagament fraudulent, ha de valorar el perill que algú faci servir les dades més endavant.",
+        "local": "Si la targeta continua activa i el risc encara és alt, el supervisor recomana que el banc t’ofereixi una manera senzilla de demanar-ne una altra de franc.",
+        "sources": [
+          {
+            "label": "Orientacions del Banc d’Espanya als emissors de targetes (PDF)",
+            "url": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-120.pdf"
+          }
+        ]
+      }
+    ],
+    "17": [
+      {
+        "title": "Hisenda i el formulari que sabia massa",
+        "summary": "L’Agència Tributària espanyola ha admès que entre el 4 i el 9 de desembre algú va consultar massivament noms i cognoms associats a números d’identificació fiscal. El formulari no permetia veure declaracions de renda, comptes bancaris ni contrasenyes.",
+        "local": "Et pot afectar encara que no hagis presentat mai el model 289. Si et prometen una devolució per SMS i hi surt el teu NIF, comprova-ho entrant directament a la seu electrònica.",
+        "sources": [
+          {
+            "label": "Avís de l’Agència Tributària",
+            "url": "https://sede.agenciatributaria.gob.es/Sede/ca_es/todas-noticias/2026/diciembre/17/consulta-no-autorizada-nombres-apellidos-electronica.html"
+          },
+          {
+            "label": "3CatInfo sobre les consultes massives",
+            "url": "https://www.3cat.cat/3catinfo/un-ciberatac-a-lagencia-tributaria-espanyola-sostreu-dades-personals-a-partir-del-nif/noticia/3445935/"
+          }
+        ]
+      },
+      {
+        "title": "La foto del passaport també viatja",
+        "summary": "En resposta a elDiario.es, Booking ha confirmat que està avisant les persones afectades per un atac a un proveïdor que verifica identitats. Els primers avisos van transcendir el dia 16. Algú podria haver accedit a dades de documents oficials i a fotografies enviades per acreditar la identitat.",
+        "local": "La plataforma no ha concretat quants viatgers hi ha afectats aquí. La clau és si vas passar per la verificació d’aquell proveïdor, que Booking tampoc no ha identificat.",
+        "sources": [
+          {
+            "label": "Resposta de Booking a elDiario.es",
+            "url": "https://www.eldiario.es/tecnologia/roban-documentos-identidad-fotografias-usuarios-booking-ciberataque_1_13744827.html"
+          },
+          {
+            "label": "MetaData sobre la verificació d’identitat",
+            "url": "https://www.metadata.cat/noticia/6697/hisenda-booking-pateixen-ciberatacs-exposen-dades-personals-de-contribuents-usuaris"
+          }
+        ]
+      },
+      {
+        "title": "Grifols posa l’incident sota el microscopi",
+        "summary": "Grifols ha comunicat un incident de ciberseguretat que, segons la primera avaluació, ha causat una exposició limitada de dades. La companyia diu que no hi veu dades sensibles afectades, però encara n’investiga l’abast exacte.",
+        "local": "Grifols té la seu internacional a Sant Cugat del Vallès. De moment afirma que l’activitat continua amb normalitat i no concreta quines persones o centres poden estar afectats.",
+        "sources": [
+          {
+            "label": "Grifols · Comunicat del 17 de desembre",
+            "url": "https://www.grifols.com/es/view-news/-/news/cybersecurity-incident"
+          },
+          {
+            "label": "Grifols · Seu internacional a Sant Cugat",
+            "url": "https://www.grifols.com/en/contact"
+          },
+          {
+            "label": "ARA · Seguiment publicat el 19 de desembre",
+            "url": "https://www.ara.cat/economia/tecnologia/onada-ciberatacs-afecta-empreses-institucions_1_5948594.html"
+          }
+        ]
+      }
+    ],
+    "18": [
+      {
+        "title": "Una entrada imprevista a Cultura Jove",
+        "summary": "Ràdio Nacional ha informat d’un ciberatac al servidor de Cultura Jove, la plataforma de la Generalitat per comprar entrades a preu reduït. L’avís assenyala que les dades dels usuaris podrien haver quedat exposades, sense precisar quines.",
+        "local": "El programa s’adreça a persones de 18 a 30 anys que van al teatre, a concerts o a festivals a Catalunya. Encara es desconeix a quants usuaris pot afectar.",
+        "sources": [
+          {
+            "label": "Ràdio Nacional a Catalunya, informatiu del migdia",
+            "url": "https://www.rtve.es/play/audios/cataluna-informativos/edicio-migdia-catalunya-18-12-2026/17366413/"
+          },
+          {
+            "label": "Com funciona Cultura Jove",
+            "url": "https://www.culturajove.cat/info"
+          }
+        ]
+      },
+      {
+        "title": "Renfe demana als usuaris que canviïn de contrasenya",
+        "summary": "Renfe Viajeros ha avisat del robatori de dades d’usuaris del web. L’atac hauria començat l’11 de desembre i Renfe el va detectar el 14. Hi ha correus, telèfons, números de targeta Más Renfe i contrasenyes protegides que no es poden llegir directament.",
+        "local": "Si tens un compte al web de Renfe, la companyia recomana canviar-ne la contrasenya com més aviat millor. Si la repeties en altres serveis, canvia-la també allà.",
+        "sources": [
+          {
+            "label": "Notificació de Renfe Viajeros",
+            "url": "https://www.renfe.com/es/es/ayuda/notificacion-personas-afectadas.html"
+          },
+          {
+            "label": "3CatInfo sobre el robatori de dades",
+            "url": "https://www.3cat.cat/3catinfo/renfe-informa-que-va-patir-un-nou-ciberatac-amb-robatori-de-dades-de-clients-fa-una-setmana/noticia/3446158/"
+          }
+        ]
+      },
+      {
+        "title": "GLS i el paquet que sap on vius",
+        "summary": "GLS Spain ha comunicat que algú ha extret informació de la plataforma on les empreses gestionen els enviaments. Segons el cas, hi ha noms i cognoms, adreces postals, correus electrònics o telèfons d’alguns destinataris i proveïdors.",
+        "local": "Esperes els regals per missatgeria? Si un SMS et demana que resolguis una incidència de seguida, consulta l’enviament directament a l’aplicació My GLS o al web oficial.",
+        "sources": [
+          {
+            "label": "Avís de GLS Spain",
+            "url": "https://gls-group.com/ES/es/gls-informa/avisos/aviso.html/"
+          },
+          {
+            "label": "3CatInfo sobre la comunicació de divendres",
+            "url": "https://www.3cat.cat/3catinfo/onada-de-robatoris-de-dades-els-ciberatacs-davui-son-les-ciberestafes-del-2027/noticia/3446207/"
+          }
+        ]
+      },
+      {
+        "title": "Abacus, entre els afectats per l’onada de robatoris",
+        "summary": "Catalunya Ràdio va informar al programa Catalunya nit que Abacus havia reconegut un robatori de dades de contacte. Segons l’emissora, les dades de pagament en van quedar al marge.",
+        "local": "Si reps un missatge que t’ofereix un descompte de soci i et demana de confirmar les dades de la targeta, consulta l’oferta directament a la cooperativa.",
+        "sources": [
+          {
+            "label": "Catalunya nit del 18 de desembre",
+            "url": "https://www.3cat.cat/3cat/catalunya-nit-de-21-a-22-h-18122026/audio/1301476/"
+          }
+        ]
+      }
+    ],
+    "19": [
+      {
+        "title": "El TRESC també surt a la llista",
+        "summary": "El Club Català de Cultura, responsable del TRESC, ha informat els socis que entre el 9 i el 10 de desembre uns tercers van aprofitar una vulnerabilitat i van entrar als servidors del web. Podrien haver obtingut credencials per accedir a la base de dades: el TRESC diu que no té proves que les dades s’hagin consultat o extret, però tampoc no ho pot descartar.",
+        "local": "L’alta a Abacus Més també et fa soci del TRESC, però aquest avís es refereix als servidors del TRESC. Si reps un missatge nadalenc amb més urgència que un tió el dia 24, comprova’l pels canals oficials abans de facilitar dades.",
+        "sources": [
+          {
+            "label": "ARA · Detalls de l’avís enviat als socis",
+            "url": "https://www.ara.cat/economia/tecnologia/onada-ciberatacs-afecta-empreses-institucions_1_5948594.html"
+          },
+          {
+            "label": "3CatInfo · Seguiment del 19 de desembre",
+            "url": "https://www.3cat.cat/3catinfo/onada-de-robatoris-de-dades-els-ciberatacs-davui-son-les-ciberestafes-del-2027/noticia/3446207/"
+          },
+          {
+            "label": "Condicions d’Abacus Més",
+            "url": "https://mes.abacus.coop/condicions-generals"
+          }
+        ]
+      },
+      {
+        "title": "Abans de fer clic, pregunta-ho al xat",
+        "summary": "L’Agència de Ciberseguretat de Catalunya ha estrenat un assistent d’intel·ligència artificial al web i a WhatsApp. Pot examinar una captura d’un missatge sospitós, explicar quins indicis d’estafa hi veu i suggerir què fer. Segons l’Agència, l’assistent elimina les dades personals de la consulta abans d’analitzar-la.",
+        "local": "Si et reclamen diners per un paquet que esperes, pots consultar el missatge abans d’obrir l’enllaç. Tapa les dades personals de la captura i confirma la incidència amb l’empresa de repartiment pel seu canal oficial.",
+        "sources": [
+          {
+            "label": "Anunci de l’Agència de Ciberseguretat de Catalunya",
+            "url": "https://ciberseguretat.gencat.cat/ca/actualitat/noticies/2026/assistent-IA-per-prevenir-estafes-digitals-protegir-ciutadania"
+          },
+          {
+            "label": "Assistent de ciberseguretat",
+            "url": "https://ciberseguretat.gencat.cat/ca/assistent-ciberseguretat"
+          },
+          {
+            "label": "Prova de 3CatInfo",
+            "url": "https://www.3cat.cat/3catinfo/mestan-estafant-ja-pots-fer-consultes-per-whatsapp-a-una-ia-de-lagencia-de-ciberseguretat/noticia/3446069/"
+          }
+        ]
+      },
+      {
+        "title": "Red.es tanca la porta a un intrús",
+        "summary": "Red.es ha comunicat que un tercer ha accedit sense autorització a alguns dels seus sistemes. L’entitat pública diu que ha aturat l’accés i que, en el moment de l’avís, no havia detectat cap filtració de dades personals. Encara treballava per recuperar els serveis afectats.",
+        "local": "Red.es gestiona els dominis acabats en .es. Si la teva entitat en té un, l’avís per si sol no permet concloure que algú hagi accedit al teu web ni a les dades dels teus usuaris.",
+        "sources": [
+          {
+            "label": "RTVE · Comunicació de Red.es del 19 de desembre",
+            "url": "https://www.rtve.es/noticias/20261219/redes-sufre-ciberataque-pero-asegura-no-detectado-filtracion-datos-personales/17367591.shtml"
+          },
+          {
+            "label": "Cadena SER · Accés no autoritzat als sistemes de Red.es",
+            "url": "https://cadenaser.com/nacional/2026/12/19/la-entidad-publica-redes-detecta-un-acceso-no-autorizado-a-sus-sistemas-aunque-descarta-una-filtracion-de-datos-personales-cadena-ser/"
+          }
+        ]
+      }
+    ],
+    "20": [
+      {
+        "title": "L’hotel era a Barcelona. El correu, d’un impostor",
+        "summary": "Un client d’un hotel de Barcelona explica avui a El País que l’establiment el va avisar d’un accés a dades personals dels hostes. Setmanes després, un correu amb el seu nom, les dates de l’estada i el nombre d’hostes li demanava que tornés a introduir les dades de la targeta. Va veure que l’adreça del web no era la de l’hotel i es va aturar. El reportatge no aclareix com havien obtingut les dades els estafadors.",
+        "local": "La reserva pot ser ben real i el missatge, fals. Si aquest Nadal et demanen que tornis a pagar per conservar l’habitació, truca a l’allotjament al número que consta a la reserva original.",
+        "sources": [
+          {
+            "label": "El País · Testimoni del client, 20 de desembre",
+            "url": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html"
+          },
+          {
+            "label": "Agència de Ciberseguretat de Catalunya · Alerta sobre reserves per WhatsApp del 3 de desembre",
+            "url": "https://ciberseguretat.gencat.cat/ca/actualitat/alertes/2026/frau-whatsapp-reserva-allotjament"
+          }
+        ]
+      },
+      {
+        "title": "A FreshBooks, les factures fan festa abans d’hora",
+        "summary": "A mitjanit, hora de Barcelona, FreshBooks ha informat que encara treballava per restablir el servei de facturació i comptabilitat. L’empresa va aïllar els sistemes el dia 17 en detectar una amenaça de seguretat. En l’actualització d’aquesta matinada ha dit que, de moment, no tenia indicis que l’incident hagués afectat les dades dels comptes. La investigació continua oberta.",
+        "local": "Als autònoms i les petites empreses que fan servir FreshBooks, la interrupció els pot endarrerir l’enviament de factures i els cobraments just abans de Nadal. L’empresa ha anunciat un altre comunicat per a les tres de la tarda, hora catalana.",
+        "sources": [
+          {
+            "label": "FreshBooks · Seguiment de l’incident, 19 de desembre a les 18 h de la costa est dels EUA",
+            "url": "https://status.freshbooks.com/incidents/dt5v35rvyq3f"
+          },
+          {
+            "label": "BleepingComputer · La interrupció del servei i els avisos dels clients",
+            "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+          }
+        ]
+      }
+    ]
+  }
+}
