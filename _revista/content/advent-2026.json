@@ -15,6 +15,51 @@
             "url": "https://support.google.com/chrome/answer/95414?hl=ca"
           }
         ]
+      },
+      {
+        "title": "1Password acaba d’avisar els afectats pel robatori de dades",
+        "summary": "L’1 de desembre, 1Password ha anunciat que ja ha avisat tots els clients afectats per la intrusió que va fer pública el 25 de novembre. L’intrús va copiar, entre altres dades, noms i adreces electròniques. Segons l’empresa, les contrasenyes desades a les caixes fortes van quedar fora del seu abast.",
+        "local": "Si reps un correu per recuperar el compte de 1Password i tu no ho has demanat, deixa l’enllaç on és. Obre l’aplicació directament. L’empresa diu que aquest incident no requereix cap canvi al compte.",
+        "sources": [
+          {
+            "label": "1Password · Comunicat del 25 de novembre i actualització de l’1 de desembre",
+            "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+          }
+        ]
+      },
+      {
+        "title": "pCloud Pass confirma que els intrusos van veure una còpia xifrada del gestor",
+        "summary": "RedesZone ha publicat l’1 de desembre l’avís que ha rebut de pCloud Pass. En l’atac del 27 de novembre, els intrusos van poder veure adreces electròniques i una còpia xifrada del contingut del gestor de contrasenyes. No hi ha constància que poguessin llegir les claus desades.",
+        "local": "Si fas servir aquest gestor, reserva la contrasenya mestra només per a pCloud Pass. La companyia adverteix que mai no te la demanarà per correu ni per telèfon.",
+        "sources": [
+          {
+            "label": "RedesZone · Avís als usuaris publicat l’1 de desembre",
+            "url": "https://www.redeszone.net/noticias/seguridad/pcloud-pass-hackeado-ciberataque-datos-robados/"
+          },
+          {
+            "label": "BleepingComputer · Seguiment del 2 de desembre",
+            "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/"
+          }
+        ]
+      },
+      {
+        "title": "Vincci i Cordial avisen de dos incidents amb les reserves d’hotel",
+        "summary": "En un avís actualitzat l’1 de desembre, Vincci Hoteles adverteix que un incident detectat el 26 de novembre podria haver exposat dades de reserves i estades. En un altre avís, Cordial Hotels informa que l’1 de desembre va saber que algú havia accedit al sistema de reserves del proveïdor Dingus. Encara no podia precisar quines dades se n’havien extret. No consta que els dos casos estiguin relacionats.",
+        "local": "Vincci té hotels a Barcelona. Cordial ha detectat missatges que suplanten els seus establiments amb dades reals de la reserva. Si has reservat amb Cordial i et demanen que confirmis l’estada per WhatsApp, la cadena diu que no cal fer-ho.",
+        "sources": [
+          {
+            "label": "Vincci Hoteles · Avís actualitzat l’1 de desembre",
+            "url": "https://www.vinccihoteles.com/es/landing-pro/aviso-ciberseguridad/"
+          },
+          {
+            "label": "Cordial Hotels · Avís sobre les reserves gestionades per Dingus",
+            "url": "https://www.becordial.com/security-notice-dingus/"
+          },
+          {
+            "label": "Brechas.es · Cronologia de l’avís de Dingus de l’1 de desembre",
+            "url": "https://brechas.es/brecha/dingus-2026-12-01/"
+          }
+        ]
       }
     ],
     "2": [
@@ -30,6 +75,21 @@
           {
             "label": "Govern d’Andorra · Mesures del 3 de desembre",
             "url": "https://www.govern.ad/ca/w/el-govern-aprova-un-conjunt-de-mesures-urgents-per-reforcar-la-ciberseguretat-i-protegir-els-serveis-publics-digitals"
+          }
+        ]
+      },
+      {
+        "title": "IONOS confirma una intrusió al núvol",
+        "summary": "El proveïdor d’allotjament IONOS va confirmar a Golem el 2 de desembre que algú havia accedit sense permís al seu servei de núvol públic. El dia 7, l’empresa va precisar que els intrusos havien pogut consultar credencials i dades de configuració i entrar als sistemes d’alguns clients. Encara investigava si n’havien llegit o extret dades.",
+        "local": "Si la teva empresa té un servidor al núvol d’IONOS, pregunta a qui l’administra si ha rebut cap avís. El proveïdor ha escrit a les adreces de contacte dels comptes que podrien estar afectats.",
+        "sources": [
+          {
+            "label": "Golem · Confirmació d’IONOS del 2 de desembre",
+            "url": "https://www.golem.de/news/cloud-ionos-bestaetigt-cyberangriff-auf-eigene-public-cloud-2612-215936.html"
+          },
+          {
+            "label": "IONOS · Ampliació del 7 de desembre",
+            "url": "https://www.ionos.es/newsroom/noticias/ataque-de-ciberdelincuentes-a-ionos-medidas-de-proteccion-para-los-clientes-en-marcha/"
           }
         ]
       }
@@ -60,6 +120,17 @@
           {
             "label": "Sleeping Money · Comparació de set botigues europees",
             "url": "https://www.sleepingmoney.com/fr-fr/actualites/intersolve-cyberattaque-cartes-cadeaux/"
+          }
+        ]
+      },
+      {
+        "title": "Vox denuncia el robatori de dades d’afiliats",
+        "summary": "El País ha publicat el 4 de desembre un avís de Vox als afiliats. El partit hi explica que algú va extreure dades d’un fitxer intern de coordinació territorial a través d’un proveïdor. Un portaveu situa la intrusió en plena precampanya. L’avís no concreta quines dades s’han endut ni quantes persones afecta.",
+        "local": "La llista podria revelar quina funció té una persona al partit. No s’ha detallat l’afectació a Catalunya. Si reps una petició de diners o de codis en nom de l’agrupació local, confirma-la pel canal que fas servir habitualment.",
+        "sources": [
+          {
+            "label": "El País · Avís als afiliats i resposta del partit del 4 de desembre",
+            "url": "https://elpais.com/espana/2026-12-04/vox-denuncia-el-hackeo-de-ficheros-con-datos-personales-de-sus-afiliados.html"
           }
         ]
       }
@@ -115,6 +186,21 @@
           {
             "label": "Escudo Digital · Aclariments del SEM del 9 de desembre",
             "url": "https://www.escudodigital.com/ciberseguridad/el-sem-acota-a-la-matriz-de-direxis-el-ciberataque-en-las-ambulancias-catalanas-y-descarta-danos-en-el-servicio.html"
+          }
+        ]
+      },
+      {
+        "title": "Android corregeix tres vulnerabilitats crítiques abans de Nadal",
+        "summary": "Google ha publicat el 7 de desembre el butlletí mensual de seguretat d’Android. Hi detalla 21 vulnerabilitats, tres de les quals qualifica de crítiques. Una de les fallades permetria que un dispositiu vinculat al mòbil obtingués més permisos dels que li corresponen sense que l’usuari hagués de tocar res.",
+        "local": "A la configuració del telèfon, busca la data de l’actualització de seguretat d’Android. Si hi diu 5 de desembre de 2026 o una data posterior, Google indica que ja hi ha totes les correccions del butlletí.",
+        "sources": [
+          {
+            "label": "Google · Butlletí del 7 de desembre, actualitzat el dia 9",
+            "url": "https://source.android.com/docs/security/bulletin/2026/2026-12-01"
+          },
+          {
+            "label": "Google · Com consultar la versió i les actualitzacions d’Android",
+            "url": "https://support.google.com/android/answer/7680439?hl=es"
           }
         ]
       }
@@ -196,6 +282,40 @@
             "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
           }
         ]
+      },
+      {
+        "title": "Un ciberatac obliga a coordinar trasplantaments per telèfon",
+        "summary": "L’Organització Nacional de Trasplantaments (ONT) ha confirmat l’11 de desembre una intrusió als seus sistemes. Mentre n’investigava l’abast, els equips han hagut d’intercanviar per telèfon dades sobre les donacions. La coordinació s’ha alentit, però els trasplantaments han continuat. En el primer balanç, l’ONT ha dit que no hi havia informació sensible compromesa.",
+        "local": "L’Organització Catalana de Trasplantaments coordina els intercanvis d’òrgans entre hospitals catalans. Quan un òrgan ha de viatjar entre Catalunya i la resta de l’Estat, la coordinació passa per l’ONT.",
+        "sources": [
+          {
+            "label": "Cadena SER · Confirmació de l’ONT de l’11 de desembre",
+            "url": "https://cadenaser.com/nacional/2026/12/11/hackeados-los-sistemas-de-la-organizacion-nacional-de-trasplantes-cadena-ser/"
+          },
+          {
+            "label": "EFE · Com han continuat els trasplantaments",
+            "url": "https://efe.com/salud/organizacion-nacional-trasplantes-ciberataque/"
+          },
+          {
+            "label": "Generalitat · Com es coordina l’intercanvi d’òrgans",
+            "url": "https://trasplantaments.gencat.cat/ca/detall/article/unitat-coordinacio-intercanvi-organs"
+          }
+        ]
+      },
+      {
+        "title": "Iberostar avisa d’un accés a les dades de les reserves",
+        "summary": "Segons l’avís als clients que ha recollit Bit Life Media l’11 de desembre, algú va accedir els dies 7 i 8 a dades identificatives, de contacte i de reserves d’Iberostar. La cadena mallorquina assegura que les dades bancàries i de les targetes van quedar al marge de l’incident.",
+        "local": "Si tens una escapada prevista per Nadal, algú que sàpiga el dia d’arribada i el nom de l’hotel pot imitar un missatge de recepció. Abans de pagar cap suplement, truca al número de la reserva original.",
+        "sources": [
+          {
+            "label": "Bit Life Media · Avís d’Iberostar de l’11 de desembre",
+            "url": "https://bitlifemedia.com/2026/12/iberostar-sufre-un-ciberataque-que-compromete-datos-personales-y-detalles-de-las-reservas-de-sus-clientes/"
+          },
+          {
+            "label": "Brechas.es · Resum i distinció respecte de l’avís de novembre",
+            "url": "https://brechas.es/brecha/iberostar-2026-12-11/"
+          }
+        ]
       }
     ],
     "12": [
@@ -211,6 +331,63 @@
           {
             "label": "OpenSecurity · El correu als afectats",
             "url": "https://www.opensecurity.es/seur-geopost-filtracion-datos-envios-vulnerabilidad-tercero/"
+          }
+        ]
+      },
+      {
+        "title": "Després de Ryanair, Jet2 i Virgin Atlantic també fan recompte",
+        "summary": "Jet2 ha comunicat el 12 de desembre que l’atac a APEXX, el mateix proveïdor de pagaments que feia servir Ryanair, ha afectat uns 75.000 clients de la companyia britànica. En 23 casos, algú va accedir també a dades de pagament. Virgin Atlantic ha xifrat en un centenar els seus clients afectats i ha descartat que els hagin pres informació de pagament.",
+        "local": "Jet2 opera a l’aeroport de Reus. L’aerolínia diu que ja ha contactat amb els 23 clients afectats per l’accés a dades de pagament. No ha detallat de quines rutes eren.",
+        "sources": [
+          {
+            "label": "Sky News · Respostes de les aerolínies i d’APEXX el 12 de desembre",
+            "url": "https://news.sky.com/story/ryanair-wizz-air-and-jet2-passengers-hit-by-data-breach-13622764"
+          },
+          {
+            "label": "TTG · Dades i avisos de les companyies, recollits el 14 de desembre",
+            "url": "https://www.ttgmedia.com/travel-industry-news/jet2-ryanair-wizz-air-virgin-atlantic-customers-hit-data-breach"
+          },
+          {
+            "label": "Aena · Jet2 a l’aeroport de Reus",
+            "url": "https://www.aena.es/ca/reus/aerolinies/jet2-com.html"
+          }
+        ]
+      },
+      {
+        "title": "Wizz Air demana als afectats que canviïn de contrasenya",
+        "summary": "En un incident diferent del d’APEXX, Wizz Air ha avisat el 12 de desembre d’un accés indegut que va detectar el dia 10. Algú va accedir a adreces electròniques i als valors que el servei calcula a partir de les contrasenyes per comprovar-les. La companyia diu que les dades de pagament van quedar al marge.",
+        "local": "Wizz Air opera al Prat. Si t’ha arribat l’avís, entra directament a l’aplicació o al web de l’aerolínia i canvia-hi la contrasenya. Tria’n una que no facis servir enlloc més.",
+        "sources": [
+          {
+            "label": "Cinco Días · Avisos de les companyies del 12 de desembre",
+            "url": "https://cincodias.elpais.com/companias/2026-12-12/wizz-air-y-jet2-se-suman-a-ryanair-y-alertan-de-una-filtracion-de-datos-de-pasajeros.html"
+          },
+          {
+            "label": "TTG · Dades i avisos de les companyies, recollits el 14 de desembre",
+            "url": "https://www.ttgmedia.com/travel-industry-news/jet2-ryanair-wizz-air-virgin-atlantic-customers-hit-data-breach"
+          },
+          {
+            "label": "Aena · Wizz Air al Prat",
+            "url": "https://www.aena.es/ca/josep-tarradellas-barcelona-el-prat/aerolinies/wizz-air.html"
+          }
+        ]
+      },
+      {
+        "title": "LOT detecta una intrusió al servei de reclamacions",
+        "summary": "El grup aeri polonès PGL ha confirmat el 12 de desembre que un atac al proveïdor que tramita les reclamacions de LOT ha permès accedir a una part de les dades de l’aerolínia. El grup encara investigava quina informació s’havien endut els atacants.",
+        "local": "LOT connecta el Prat amb Varsòvia. Si hi tens una reclamació oberta i et demanen dades bancàries per tramitar una indemnització, comprova la petició pel canal on vas presentar la reclamació.",
+        "sources": [
+          {
+            "label": "PGL · Comunicat sobre el proveïdor de LOT",
+            "url": "https://pgl.pl/centrum-prasowe/informacja-o-incydencie-bezpieczenstwa-u-zewnetrznego-dostawcy-pll-lot/"
+          },
+          {
+            "label": "PGL · Registre de comunicats del 12 de desembre",
+            "url": "https://pgl.pl/centrum-prasowe/"
+          },
+          {
+            "label": "Aena · Destinacions de LOT des del Prat",
+            "url": "https://www.aena.es/ca/josep-tarradellas-barcelona-el-prat/aerolinies/lot-polsih-airlines.html"
           }
         ]
       }
@@ -249,6 +426,48 @@
           {
             "label": "Consells de l’Agència de Ciberseguretat de Catalunya",
             "url": "https://ciberseguretat.gencat.cat/ca/actualitat/alertes/2026/ciberatac-a-redsys-exposa-dades-de-targetes-bancaries"
+          }
+        ]
+      },
+      {
+        "title": "A iLovePDF podrien haver quedat exposats noms i adreces electròniques. I els documents?",
+        "summary": "L’empresa barcelonina iLovePDF ha confirmat a Numerama el 14 de desembre que algú va entrar en una part dels seus sistemes el dia 3. Hi podrien haver quedat exposats noms, cognoms i adreces electròniques. La companyia assegura que l’intrús no va accedir als documents, les contrasenyes ni les dades de pagament. No ha precisat quants usuaris afecta.",
+        "local": "Si aquests dies has ajuntat factures o comprimit un PDF amb aquest servei, desconfia d’un correu que et demani que tornis a obrir el document. Que sàpiguen el teu nom no vol dir que hagin vist el fitxer.",
+        "sources": [
+          {
+            "label": "Numerama · Confirmació d’iLovePDF del 14 de desembre",
+            "url": "https://www.numerama.com/cyberguerre/2401345-ilovepdf-victime-dun-piratage-voici-les-donnees-concernees-et-ce-quil-faut-surveiller.html"
+          },
+          {
+            "label": "Xataka · Quines dades hi havia en el sistema afectat",
+            "url": "https://www.xataka.com/seguridad/compania-espanola-ilovepdf-sufre-brecha-seguridad-que-ha-podido-comprometer-datos-personales-usuarios"
+          },
+          {
+            "label": "iLovePDF · Origen i seu a Barcelona",
+            "url": "https://www.ilovepdf.com/help/about"
+          }
+        ]
+      },
+      {
+        "title": "Apple corregeix una fallada que ja s’havia aprofitat a Chrome",
+        "summary": "El 14 de desembre Apple ha actualitzat els sistemes de l’iPhone, l’iPad i el Mac a la versió 27.3. Entre les correccions hi ha la d’un error en un component que també feia servir Chrome. Google ja havia alertat al novembre que algú aprofitava la fallada contra usuaris del navegador. En publicar-se les actualitzacions, no hi havia constància d’atacs per aquesta via contra usuaris d’Apple.",
+        "local": "Si ja havies actualitzat Chrome, encara et queda una comprovació. El navegador i el sistema operatiu reben les correccions per separat. Revisa si tens cap actualització de programari pendent.",
+        "sources": [
+          {
+            "label": "Apple · Actualitzacions de seguretat del 14 de desembre",
+            "url": "https://support.apple.com/en-us/100100"
+          },
+          {
+            "label": "Apple · Correccions per a iOS i iPadOS 27.3",
+            "url": "https://support.apple.com/en-us/150141"
+          },
+          {
+            "label": "Google · Avís de seguretat de Chrome del 9 de novembre",
+            "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html"
+          },
+          {
+            "label": "SecurityWeek · Seguiment del 15 de desembre i antecedent de Chrome",
+            "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/"
           }
         ]
       }
@@ -330,6 +549,21 @@
             "url": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-120.pdf"
           }
         ]
+      },
+      {
+        "title": "Milanuncios avisa que podrien haver copiat domicilis d’enviament",
+        "summary": "Milanuncios ha avisat per correu alguns usuaris que una intrusió del 7 de desembre podria haver exposat adreces electròniques i domicilis d’enviament. L’avís s’ha fet públic el dia 16. La plataforma de compravenda de segona mà no ha concretat quantes persones hi ha afectades.",
+        "local": "Has venut la bicicleta abans que arribi el tió? Si et demanen diners per recollir-la a casa, comprova l’estat de l’enviament a l’aplicació. Fins i tot un missatge amb el carrer i el número correctes pot ser fals.",
+        "sources": [
+          {
+            "label": "ADSLZone · Avisos del 16 de desembre",
+            "url": "https://www.adslzone.net/noticias/seguridad/oleada-ciberataques-empresas-diciembre-2026/"
+          },
+          {
+            "label": "Escudo Digital · Detalls de l’avís als usuaris, publicats el dia 17",
+            "url": "https://www.escudodigital.com/ciberseguridad/milanuncios-brecha-datos.html"
+          }
+        ]
       }
     ],
     "17": [
@@ -379,6 +613,55 @@
           {
             "label": "ARA · Seguiment publicat el 19 de desembre",
             "url": "https://www.ara.cat/economia/tecnologia/onada-ciberatacs-afecta-empreses-institucions_1_5948594.html"
+          }
+        ]
+      },
+      {
+        "title": "1Password explica com una falsa entrevista de feina va obrir la porta a l’intrús",
+        "summary": "El 17 de desembre, 1Password ha explicat que l’atac del novembre va començar amb un fals reclutador. Un desenvolupador va fer una prova de programació que amagava codi maliciós. L’intrús va acabar copiant codi de l’empresa i dades d’alguns comptes de l’entorn nord-americà, com ara noms, adreces electròniques i preferències. Segons la investigació, no hi ha indicis que accedís al contingut de les caixes fortes.",
+        "local": "Pots viure a Catalunya i tenir el compte als Estats Units. Mira el domini amb què entres al servei. La intrusió va afectar alguns comptes de 1Password.com. Segons l’empresa, els de la regió europea, 1Password.eu, en van quedar al marge.",
+        "sources": [
+          {
+            "label": "1Password · Resultats de la investigació del 17 de desembre",
+            "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+          },
+          {
+            "label": "1Password · Com identificar la regió on s’allotja el compte",
+            "url": "https://support.1password.com/regions/"
+          },
+          {
+            "label": "BleepingComputer · Seguiment del 18 de desembre",
+            "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+          }
+        ]
+      },
+      {
+        "title": "Todos Tus Libros alerta que podria haver quedat exposat l’historial de comandes",
+        "summary": "La plataforma de les llibreries ha avisat els usuaris arran d’un incident detectat el dia 15. Segons l’avís que recull Brechas.es el 17 de desembre, algú podria haver accedit a les dades de contacte, les comandes, el NIF de qui l’hagués facilitat i els valors que el servei calcula per verificar les contrasenyes. La plataforma no ha pogut confirmar que se n’hagi extret informació.",
+        "local": "Si has encarregat llibres per regalar, comprova la comanda al web de la llibreria o de la plataforma abans de pagar cap recàrrec que et reclamin per correu.",
+        "sources": [
+          {
+            "label": "Brechas.es · Avís als lectors del 17 de desembre",
+            "url": "https://brechas.es/brecha/todostuslibros-2026-12-17/"
+          },
+          {
+            "label": "Infobae · Recull del 19 de desembre",
+            "url": "https://www.infobae.com/espana/2026/12/19/mas-de-20-ciberataques-en-una-semana-en-espana-la-oleada-de-brechas-de-seguridad-en-organismos-publicos-bancos-y-empresas-de-transporte-y-paqueteria-dispara-las-alertas/"
+          }
+        ]
+      },
+      {
+        "title": "Hoteles RH detecta correus que suplanten la cadena després d’un robatori de dades",
+        "summary": "Hoteles RH ha avisat els clients el 17 de desembre d’un robatori de dades de reserves que va detectar el dia 15 en un proveïdor, segons recull Brechas.es. Entre les dades que podrien haver quedat exposades hi ha el nom, el correu, l’establiment, les dates i el preu de l’estada. La cadena ha detectat correus que en suplanten la identitat.",
+        "local": "Si has reservat uns dies al País Valencià, on la cadena té hotels, un correu fraudulent podria encertar el preu fins a l’últim cèntim. Abans de pagar, truca al número de l’hotel que consta a la reserva i pregunta si t’han enviat el missatge.",
+        "sources": [
+          {
+            "label": "Brechas.es · Avís de la cadena del 17 de desembre",
+            "url": "https://brechas.es/brecha/hotelesrh-2026-12-17/"
+          },
+          {
+            "label": "Infobae · Recull del 19 de desembre",
+            "url": "https://www.infobae.com/espana/2026/12/19/mas-de-20-ciberataques-en-una-semana-en-espana-la-oleada-de-brechas-de-seguridad-en-organismos-publicos-bancos-y-empresas-de-transporte-y-paqueteria-dispara-las-alertas/"
           }
         ]
       }
@@ -437,6 +720,51 @@
           {
             "label": "Catalunya nit del 18 de desembre",
             "url": "https://www.3cat.cat/3cat/catalunya-nit-de-21-a-22-h-18122026/audio/1301476/"
+          }
+        ]
+      },
+      {
+        "title": "Forus avisa els abonats d’una filtració que inclou l’IBAN",
+        "summary": "La cadena de gimnasos Forus ha comunicat als clients que una intrusió detectada l’11 de novembre ha compromès noms, cognoms, adreces electròniques, DNI i números de compte bancari. El Español n’ha publicat l’avís el 18 de desembre.",
+        "local": "Forus té un centre a les Corts, a Barcelona. La cadena no ha detallat quins centres tenen abonats afectats. Si has rebut l’avís, revisa els moviments del compte on et cobren la quota.",
+        "sources": [
+          {
+            "label": "El Español · Comunicació als abonats recollida el 18 de desembre",
+            "url": "https://www.elespanol.com/invertia/empresas/20261218/cadena-gimnasios-forus-sufre-ciberataque-logrado-robar-numeros-cuenta-dni-nombres/1003744500629_0.html"
+          },
+          {
+            "label": "Forus · Centre de les Corts",
+            "url": "https://lescorts.forus.es/"
+          }
+        ]
+      },
+      {
+        "title": "Chollometro detecta que un intrús s’ha endut dades dels caçadors d’ofertes",
+        "summary": "Chollometro ha explicat el 18 de desembre que un intrús va copiar noms d’usuari, adreces electròniques, identificadors i les empremtes que el servei calcula per verificar les contrasenyes. En alguns casos també va obtenir la data de registre. L’accés va començar la nit del 3 al 4 de desembre i la plataforma d’ofertes el va detectar el dia 16.",
+        "local": "Si hi busques regals, vigila els correus amb ofertes que et demanen que iniciïs sessió. Les contrasenyes febles es poden arribar a endevinar a partir de les empremtes. Si repeties la mateixa clau en altres serveis, canvia-la també allà.",
+        "sources": [
+          {
+            "label": "Chollometro · Avís de seguretat del 18 de desembre",
+            "url": "https://www.chollometro.com/temas/aviso-importante-de-seguridad-por-un-acceso-no-autorizado-a-datos-de-usuarios-de-chollometro-2122111"
+          },
+          {
+            "label": "Xataka · Cronologia de l’incident",
+            "url": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes"
+          }
+        ]
+      },
+      {
+        "title": "Aquaservice avisa d’un accés a noms i números de DNI",
+        "summary": "Segons l’avís als clients que ha recollit Brechas.es el 18 de desembre, una intrusió a Aquaservice ha exposat noms, cognoms i números de DNI d’una part de la clientela. L’empresa de repartiment d’aigua i cafè ha descartat que hi hagi dades de comptes bancaris o targetes entre la informació afectada.",
+        "local": "Si et truquen per canviar el compte on et cobren les garrafes, desconfia’n encara que sàpiguen el teu DNI. Penja i truca al telèfon que consta a la factura.",
+        "sources": [
+          {
+            "label": "Brechas.es · Avís del 18 de desembre als clients d’Aquaservice",
+            "url": "https://brechas.es/brecha/aquaservice-2026-12-18/"
+          },
+          {
+            "label": "Infobae · Recull del 19 de desembre",
+            "url": "https://www.infobae.com/espana/2026/12/19/mas-de-20-ciberataques-en-una-semana-en-espana-la-oleada-de-brechas-de-seguridad-en-organismos-publicos-bancos-y-empresas-de-transporte-y-paqueteria-dispara-las-alertas/"
           }
         ]
       }
