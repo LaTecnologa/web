@@ -1,3 +1,4 @@
+import advent from '../content/advent-2026.json' with {type:'json'};
 import catalogue from '../content/hemeroteca.json' with {type:'json'};
 import snapshot from '../publicacio.json' with {type:'json'};
 import {createPublication} from '../packages/hemeroteca/publication.mjs';
@@ -18,6 +19,7 @@ export const receipt = {
   rows: [...articles].sort((a,b) => b.date.localeCompare(a.date) || a.path.localeCompare(b.path)).map(({path,title}) => ({path,title}))
 };
 export const publication = createPublication(articles, {
+  advent,
   publicSite: true, measurementId: 'G-JC52C3P30K',
   home: snapshot.home,
   featuredPaths: snapshot.featured.length ? snapshot.featured : undefined

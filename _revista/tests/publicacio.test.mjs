@@ -28,6 +28,8 @@ test('publica una peça amb seccions i subapartats i la incorpora als índexs', 
   };
   const snapshot = { id: 'edicio-prova', articles: [article], featured: [path], withdrawn: [], media: {} };
   await writeFile(join(builder, 'content/hemeroteca.json'), '[]');
+  const story = {title:'Avís de prova',summary:'Resum.',local:'Impacte.',sources:[{url:'https://example.org/',label:'Font'}]};
+  await writeFile(join(builder, 'content/advent-2026.json'), JSON.stringify({days:{1:[story]}}));
   await writeFile(join(builder, 'fitxers-gestionats.json'), '[]');
   await writeFile(join(builder, 'publicacio.json'), JSON.stringify(snapshot));
   execFileSync(process.execPath, ['_revista/desplega.mjs'], { cwd: root });
@@ -39,6 +41,21 @@ test('publica una peça amb seccions i subapartats i la incorpora als índexs', 
   const receipt = JSON.parse(await readFile(join(root, 'publicacio.json'), 'utf8'));
   assert.equal(receipt.id, snapshot.id);
   assert.deepEqual(receipt.rows, [{ path, title: article.title }]);
+
+  await t.test('l’anunci enllaça al calendari i només s’obren les dates disponibles', async () => {
+    for (const index of ['index.html', path + 'index.html', 'category/a-fons/index.html', 'hemeroteca/index.html']) {
+      const page = await readFile(join(root, index), 'utf8');
+      assert.match(page, /class="ad-promo" href="\/advent\/"/);
+      assert.doesNotMatch(page, /29n\.tecnologa\.cat|Brúixola/);
+    }
+    const calendar = await readFile(join(root, 'advent/index.html'), 'utf8');
+    assert.equal(calendar.match(/class="ad-door"/g).length, 31);
+    assert.equal(calendar.match(/<a class="ad-door"/g).length, 1);
+    assert.match(calendar, /href="#dia-1"/);
+    assert.match(calendar, /Avís de prova/);
+    assert.match(calendar, /src="\/marca\/advent\.js"/);
+    assert.match(await readFile(join(root, 'sitemap.xml'), 'utf8'), /https:\/\/tecnologa\.cat\/advent\//);
+  });
 
   await t.test('genera les targetes de marca i de peça i en retira les que deixen de publicar-se', async () => {
     async function cardImage(pagePath) {
@@ -53,6 +70,7 @@ test('publica una peça amb seccions i subapartats i la incorpora als índexs', 
       return url.pathname;
     }
     const brand = await cardImage('/');
+    assert.equal(await cardImage('/advent/'), brand);
     assert.equal(await cardImage(path), brand);
 
     const base64 = 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGOQM3IDAAEIAJdlV1jTAAAAAElFTkSuQmCC';
