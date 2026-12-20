@@ -42,6 +42,16 @@ test('publica una peça amb seccions i subapartats i la incorpora als índexs', 
   assert.equal(receipt.id, snapshot.id);
   assert.deepEqual(receipt.rows, [{ path, title: article.title }]);
 
+  await t.test('la portada i les pàgines interiors enllacen la icona de la revista', async () => {
+    const icon = await readFile(new URL('../../marca/favicon.png', import.meta.url));
+    assert.deepEqual([icon.readUInt32BE(16), icon.readUInt32BE(20)], [64, 64]);
+    for (const index of ['index.html', path + 'index.html', 'category/a-fons/index.html', 'hemeroteca/index.html', 'advent/index.html']) {
+      const head = (await readFile(join(root, index), 'utf8')).split('</head>')[0];
+      assert.ok(head.includes('<link rel="icon" type="image/png" sizes="64x64" href="/marca/favicon.png">'), index);
+      assert.ok(head.includes('<link rel="apple-touch-icon" href="/marca/favicon.png">'), index);
+    }
+  });
+
   await t.test('l’anunci enllaça al calendari i només s’obren les dates disponibles', async () => {
     for (const index of ['index.html', path + 'index.html', 'category/a-fons/index.html', 'hemeroteca/index.html']) {
       const page = await readFile(join(root, index), 'utf8');
