@@ -56,6 +56,12 @@ test('publica una peça amb seccions i subapartats i la incorpora als índexs', 
     for (const index of ['index.html', path + 'index.html', 'category/a-fons/index.html', 'hemeroteca/index.html']) {
       const page = await readFile(join(root, index), 'utf8');
       assert.match(page, /class="ad-promo" href="\/advent\/"/);
+      const strip = page.indexOf('class="ad-strip" href="/advent/"');
+      if (index === 'index.html') {
+        assert.ok(page.indexOf('</header>') < strip && strip < page.indexOf('class="h-wrap h-home"'));
+      } else {
+        assert.equal(strip, -1, index);
+      }
       assert.doesNotMatch(page, /29n\.tecnologa\.cat|Brúixola/);
     }
     const calendar = await readFile(join(root, 'advent/index.html'), 'utf8');
@@ -63,7 +69,8 @@ test('publica una peça amb seccions i subapartats i la incorpora als índexs', 
     assert.equal(calendar.match(/<a class="ad-door"/g).length, 1);
     assert.match(calendar, /href="#dia-1"/);
     assert.match(calendar, /Avís de prova/);
-    assert.match(calendar, /src="\/marca\/advent\.js"/);
+    assert.match(calendar, /src="\/marca\/advent-lector\.js"/);
+    assert.doesNotMatch(calendar, /class="ad-strip"/);
     assert.match(await readFile(join(root, 'sitemap.xml'), 'utf8'), /https:\/\/tecnologa\.cat\/advent\//);
   });
 

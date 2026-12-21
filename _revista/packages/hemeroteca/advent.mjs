@@ -1,4 +1,4 @@
-import {adventStyles,promoStyles} from './advent-styles.mjs';
+import {adventStyles,promoStyles,stripStyles} from './advent-styles.mjs';
 
 export const adventPath='/advent/';
 export const adventTitle='Calendari d’advent dels ciberatacs';
@@ -15,6 +15,13 @@ export function calendarAt(entries,now=new Date()) {
   const days={};
   for(let day=1;day<=31 && openings[day-1]<=now;day++) days[day]=entries[day]??[];
   return {days};
+}
+
+export function adventStrip() {
+  return `<style>${stripStyles}</style><a class="ad-strip" href="${adventPath}">
+    <strong>Enguany, el tió demana doble autenticació.</strong>
+    <span>Obre el calendari d’advent dels ciberatacs</span>
+  </a>`;
 }
 
 export function adventPromo() {
@@ -294,5 +301,5 @@ export function adventPage({days,live=false},esc) {
       </nav>
     </dialog>
     <script defer src="/marca/advent-escena.js"></script>
-    <script defer src="/marca/advent.js"${refresh}></script>`;
+    <script defer src="/marca/advent-lector.js"${refresh}></script>`;
 }

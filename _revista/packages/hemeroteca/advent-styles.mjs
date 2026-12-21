@@ -1,3 +1,19 @@
+export const stripStyles=`
+.ad-strip{position:relative;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.22rem 1.6rem;min-height:4.5rem;padding:.7rem 8rem;text-align:center;text-wrap:balance;line-height:1.28;text-decoration:none;color:#fff4dc;background:linear-gradient(100deg,#31070b,#760f29 47%,#39080f);border-bottom:2px solid #d5a35b}
+.ad-strip:before,.ad-strip:after{content:'';position:absolute;inset-block:0;width:8rem;background:url('/marca/advent-salo.webp') no-repeat 0 40%/32rem auto;mask-image:linear-gradient(to right,#000 65%,transparent)}
+.ad-strip:before{left:0}
+.ad-strip:after{right:0;background-size:26rem auto;background-position:right 80%;mask-image:linear-gradient(to left,#000 70%,transparent)}
+.ad-strip strong{font:bold clamp(1.13rem,1.7vw,1.38rem)/1.2 Georgia,serif}
+.ad-strip span{font-weight:bold;text-decoration:underline;text-underline-offset:.2em;color:#ffdc91}
+.ad-strip:hover span,.ad-strip:focus-visible span{color:white;text-decoration-thickness:2px}
+.ad-strip:focus-visible{outline:3px solid #ffdc91;outline-offset:-4px}
+@media(max-width:43rem){
+  .ad-strip{padding-inline:1rem 5.5rem;flex-direction:column;text-align:left;align-items:start}
+  .ad-strip:before{display:none}
+  .ad-strip:after{width:5.5rem;background-position:right -1.35rem top 76%}
+}
+`;
+
 export const promoStyles=`
 .ad-promo{display:block;position:relative;overflow:hidden;padding:1.55rem 1.15rem 1.2rem;background:linear-gradient(90deg,#28070afb 0%,#350913e8 40%,#35091300 81%),url('/marca/advent-salo.webp') right center/auto 100% no-repeat,#310a0d;color:#fff4d9;border-top:4px solid var(--accent);text-decoration:none}
 .ad-promo strong{display:block;font:bold clamp(1.7rem,2.1vw,2.15rem)/1.01 Georgia,serif;letter-spacing:-.04em;max-width:67%;text-shadow:0 2px 6px #160306}
