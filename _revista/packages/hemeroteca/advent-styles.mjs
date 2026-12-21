@@ -12,6 +12,7 @@ export const stripStyles=`
   .ad-strip:before{display:none}
   .ad-strip:after{width:5.5rem;background-position:right -1.35rem top 76%}
 }
+@media print{.ad-strip{display:none}}
 `;
 
 export const promoStyles=`
