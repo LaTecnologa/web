@@ -1,4 +1,4 @@
-import {adventPath,adventTitle,adventPromo,adventPage} from './advent.mjs';
+import {adventPath,adventTitle,adventPromo,adventStrip,adventPage} from './advent.mjs';
 import {archiveURL} from '../editorial/schema.mjs';
 import {marca, rutaTargeta} from './targetes.mjs';
 import { styles } from './styles.mjs';
@@ -167,7 +167,8 @@ function home(ctx) {
     featured=candidates?candidates.filter(a=>a!==leads[0]):selected(ctx.all,historicalFeatures,3);
     blocks=sections.map(s=>sectionBlock(s,(ctx.categories.get(s.slug)?.articles??[]).slice(0,5))).join('');
   }
-  return '<div class="h-wrap h-home"><h1 class="h-visually-hidden">La Tecnòloga, portada</h1>'+hero(leads)+features(featured)+columns(ctx,blocks+'<p><a href="/hemeroteca/">Llegeix totes les peces de l’hemeroteca</a></p>')+'</div>';
+  return (ctx.adventLink ? adventStrip() : '')+
+    '<div class="h-wrap h-home"><h1 class="h-visually-hidden">La Tecnòloga, portada</h1>'+hero(leads)+features(featured)+columns(ctx,blocks+'<p><a href="/hemeroteca/">Llegeix totes les peces de l’hemeroteca</a></p>')+'</div>';
 }
 function head(title,description='',crumb='') {
   return '<header class="h-page-head"><p class="h-breadcrumb"><a href="/">Portada</a>'+(crumb?' / '+crumb:'')+'</p><h1>'+escape(title)+'</h1>'+(description?'<p class="h-entry-sub">'+escape(description)+'</p>':'')+'</header>';
