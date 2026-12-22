@@ -2417,6 +2417,27 @@
             "url": "https://crypto.news/casa-bitcoin-customer-data-breach/"
           }
         ]
+      },
+      {
+        "caseId": "aepd-bretxes-2026",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 3,
+        "title": "L’AEPD rep més de 8.800 notificacions de bretxes de dades en un any",
+        "summary": "L’Agència Espanyola de Protecció de Dades va anunciar el 21 de desembre que aquest 2026 ha rebut més de 8.800 notificacions de bretxes de dades personals, davant de les 2.765 de l’any passat. El regulador ha publicat vuit mesures per reduir l’exposició i preparar la resposta als incidents.",
+        "local": "Una notificació no equival necessàriament a un ciberatac confirmat ni indica quantes persones han quedat afectades. L’AEPD també recopila recursos sobre IA ofensiva, però no aporta proves que permetin atribuir a la IA totes aquestes bretxes: no tot el carbó del sac l’ha portat el mateix atacant.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "AEPD · Recomanacions davant la intensificació dels ciberatacs, 21 de desembre",
+            "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-recomendaciones-y-recursos-para-proteger-los"
+          },
+          {
+            "kind": "original",
+            "label": "AEPD · Document de recomanacions i recursos (PDF)",
+            "url": "https://www.aepd.es/documento/recomendaciones-recursos-proteccion-datos-personales.pdf"
+          }
+        ]
       }
     ],
     "22": [
@@ -2449,6 +2470,22 @@
             "kind": "primera-ma",
             "label": "SER Catalunya · Dades facilitades per fonts de l’APDCAT, 22 de desembre",
             "url": "https://cadenaser.com/cataluna/2026/12/22/allau-de-ciberatacs-a-organismes-publics-un-al-dia-en-lultim-mes-a-catalunya-sercat/"
+          }
+        ]
+      },
+      {
+        "caseId": "queensland-health-maple",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 3,
+        "title": "Queensland Health confirma una filtració a la plataforma de llicències Maple",
+        "summary": "El departament de salut de Queensland ha avisat 28.965 persones i 6.841 empreses després que un intrús accedís, entre el 7 i el 10 de desembre, a la plataforma externa Maple. La informació exposada inclou dades de contacte, dates de naixement i dades de les llicències.",
+        "local": "El departament australià no ha trobat indicis que l’atac arribés a la seva xarxa ni que afectés històries clíniques. No hi ha cap impacte específic confirmat a Catalunya: almenys els expedients mèdics no han acabat dins aquest sac de Nadal.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "The Guardian · Declaracions directes de Queensland Health, 22 de desembre",
+            "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns"
           }
         ]
       }
