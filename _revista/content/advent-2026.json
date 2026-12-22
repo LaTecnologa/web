@@ -2485,6 +2485,49 @@
             "url": "https://www.europapress.es/euskadi/noticia-kutxabank-activa-protocolos-seguridad-detectar-acceso-malicioso-no-autorizado-20261221214948.html"
           }
         ]
+      },
+      {
+        "caseId": "trade-window-origin",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 2,
+        "title": "TradeWindow comunica que una intrusió ha exposat 2.443 comptes de la plataforma Origin",
+        "summary": "La firma neozelandesa de programari per al comerç internacional ha comunicat que algú va accedir a Origin entre el 15 i el 17 de desembre. S’hi van exposar correus electrònics, contrasenyes xifrades i unes 8.200 referències de certificats d’origen, però no els documents oficials, les signatures ni dades financeres.",
+        "local": "La comunicació borsària es va publicar quan a Barcelona eren les 20.30 h del dia 21. No consta cap client català afectat; si alguna empresa d’aquí utilitza Origin, toca seguir l’avís del proveïdor i canviar la contrasenya si encara queda per fer. El comerç exterior ja té prou duanes sense afegir-hi un grinch digital.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "NZX · Comunicació de TradeWindow del 22 de desembre a les 08.30 h de Nova Zelanda, 21 de desembre a les 20.30 h de Barcelona",
+            "url": "https://announcements.nzx.com/announcement/486006"
+          },
+          {
+            "kind": "primera-ma",
+            "label": "Reuters · Confirmació de TradeWindow i dades exposades",
+            "url": "https://www.reuters.com/legal/litigation/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records-2026-12-21/"
+          }
+        ]
+      },
+      {
+        "caseId": "cass-andorra-2026",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 3,
+        "occurredOn": "2026-11-11",
+        "title": "L’APDA demana personar-se en la causa per la filtració de la CASS",
+        "summary": "L’Agència Andorrana de Protecció de Dades ha presentat un escrit a la Batllia per intervenir com a actora civil en el procediment penal. Vol aclarir què se n’ha fet, de les dades obtingudes sense autorització, si hi havia avisos previs sobre les febleses del sistema i quines mesures s’havien adoptat. La petició no determina responsabilitats ni substitueix les reclamacions individuals.",
+        "local": "La CASS va detectar l’11 de novembre un accés indegut al portal de declarants que permetia consultar dades identificatives, però no informació sanitària, econòmica ni de prestacions. No consta quantes persones residents a Catalunya hi poden estar afectades; per proximitat, és un d’aquells paquets que convé vigilar encara que no porti llaç.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "CASS · Avís original sobre l’incident de seguretat",
+            "url": "https://www.cass.ad/incident-de-seguretat"
+          },
+          {
+            "kind": "primera-ma",
+            "label": "Ràdio Valira · Anunci de l’APDA del 21 de desembre",
+            "url": "https://radiovalira.ad/2026/12/21/lapda-vol-esclarir-el-desti-de-les-dades-personals-sostretes-de-la-cass/"
+          }
+        ]
       }
     ],
     "22": [
@@ -2533,6 +2576,27 @@
             "kind": "primera-ma",
             "label": "The Guardian · Declaracions directes de Queensland Health, 22 de desembre",
             "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns"
+          }
+        ]
+      },
+      {
+        "caseId": "labour-party-uk-2026",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 2,
+        "title": "El Partit Laborista britànic confirma que l’incident va exposar dades personals",
+        "summary": "El partit ha avisat per correu alguns membres i simpatitzants que algú va accedir a una quantitat limitada de dades personals en sistemes digitals secundaris. Assegura que els sistemes principals d’afiliació i donacions, i les dades financeres que contenen, no van quedar afectats. Encara no ha dit quantes persones hi ha implicades ni qui hi ha al darrere.",
+        "local": "No hi ha cap afectació específica confirmada a Catalunya. El cas recorda que les dades de participació política poden ser especialment delicades: abans de seguir un enllaç nadalenc amb massa garlandes, comproveu el missatge pel canal oficial.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "Recorded Future News · Correu enviat pel Partit Laborista als afectats, 22 de desembre",
+            "url": "https://therecord.media/uk-labor-party-data-breach"
+          },
+          {
+            "kind": "context",
+            "label": "BBC · Confirmació inicial de l’incident i sistemes desconnectats el 9 de desembre",
+            "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo"
           }
         ]
       }
