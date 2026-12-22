@@ -23,3 +23,24 @@ img{display:block;max-width:100%;height:auto}a{color:var(--accent);text-underlin
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 @media print{.h-nav,.h-mobile,.h-side,.h-foot,.h-dots,.h-skip,.h-banner{display:none!important}.h-brand{padding:1rem}.h-brand img{width:20rem}.h-wrap{width:100%}.h-columns{display:block}}
 `;
+
+export const compactHeaderStyles = `
+@media screen{
+ body>header{display:flex;align-items:center;justify-content:center;gap:3vw;padding:.55rem 2.5%;background:#100d10;border-bottom:2px solid var(--accent)}
+ .h-brand,.h-nav{background:none}.h-brand{padding:0;flex:none}.h-brand img{width:clamp(10rem,16vw,14.5rem);filter:brightness(1.7)}
+ .h-brand p{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .h-nav{flex:1;max-width:70rem}.h-nav-inner{width:100%}.h-nav-list a{padding:.75rem .52rem;font-size:clamp(.77rem,1.05vw,.92rem)}
+}
+@media screen and (max-width:64rem){
+ body>header{position:relative;padding:.7rem 0}.h-brand img{width:clamp(9.2rem,34vw,12rem)}
+ .h-nav{display:none}.h-mobile{display:block;position:absolute;left:0;top:50%;transform:translateY(-50%);z-index:10;background:transparent;border:none;color:white}
+ .h-mobile summary{display:flex;gap:.55rem;align-items:center;padding:.5rem 1rem;cursor:pointer;list-style:none;font-weight:bold}
+ .h-mobile summary::-webkit-details-marker{display:none}
+ .h-mobile .h-burger{display:block;width:1.25rem;height:.85rem;border-block:2px solid currentColor;position:relative}
+ .h-mobile .h-burger:after{content:'';position:absolute;height:2px;inset:calc(50% - 1px) 0 auto;background:currentColor}
+ .h-mobile nav{position:absolute;left:0;top:100%;background:#181519;width:min(22rem,100vw);max-height:75vh;overflow:auto;padding:.65rem 1.1rem}
+ .h-mobile ul{list-style:none;padding:0}.h-mobile nav a{display:block;color:white;text-decoration:none;padding:.38em 0}
+ .h-mobile nav .h-drop{display:block;position:static;background:none;padding:0 1rem;box-shadow:none}
+}
+@media screen and (max-width:27rem){.h-mobile summary{font-size:0}.h-mobile .h-burger{font-size:1rem}}
+`;

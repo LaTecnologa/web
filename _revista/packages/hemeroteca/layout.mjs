@@ -1,7 +1,7 @@
 import {adventPath,adventTitle,adventPromo,adventStrip,adventPage} from './advent.mjs';
 import {archiveURL} from '../editorial/schema.mjs';
 import {marca, rutaTargeta} from './targetes.mjs';
-import { styles } from './styles.mjs';
+import { styles, compactHeaderStyles } from './styles.mjs';
 import { infoPages, consentPanel } from './info.mjs';
 
 const sections = [
@@ -88,8 +88,10 @@ function imageMetadata(image) {
     '<meta name="twitter:image" content="'+url+'"><meta name="twitter:image:alt" content="'+alt+'">';
 }
 function documentPage(ctx,path,title,description,content,image) {
+  const compactHeader=ctx.byPath.has(path) || path===adventPath;
+  const pageStyles=path==='/' ? carouselStyles(ctx.home?.groups[0].slots.length??3) : compactHeader ? compactHeaderStyles : '';
   const label=title==='Portada'?'La Tecnòloga · '+slogan:escape(title)+' · La Tecnòloga';
-  return '<!doctype html><html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+label+'</title><meta name="description" content="'+escape(description || slogan)+'"><meta property="og:title" content="'+label+'"><meta property="og:description" content="'+escape(description || slogan)+'">'+(image ? imageMetadata(image) : '')+'<link rel="icon" type="image/png" sizes="64x64" href="/marca/favicon.png"><link rel="apple-touch-icon" href="/marca/favicon.png"><link rel="alternate" type="application/rss+xml" href="/rss.xml" title="RSS de La Tecnòloga"><style>'+styles+(path==='/'?carouselStyles(ctx.home?.groups[0].slots.length??3):'')+'</style></head><body><a class="h-skip" href="#contingut">Salta al contingut</a>'+header(path,ctx.menuTopics)+'<main id="contingut">'+content+'</main>'+footer()+consentPanel(ctx.consent)+'</body></html>';
+  return '<!doctype html><html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+label+'</title><meta name="description" content="'+escape(description || slogan)+'"><meta property="og:title" content="'+label+'"><meta property="og:description" content="'+escape(description || slogan)+'">'+(image ? imageMetadata(image) : '')+'<link rel="icon" type="image/png" sizes="64x64" href="/marca/favicon.png"><link rel="apple-touch-icon" href="/marca/favicon.png"><link rel="alternate" type="application/rss+xml" href="/rss.xml" title="RSS de La Tecnòloga"><style>'+styles+pageStyles+'</style></head><body><a class="h-skip" href="#contingut">Salta al contingut</a>'+header(path,ctx.menuTopics)+'<main id="contingut">'+content+'</main>'+footer()+consentPanel(ctx.consent)+'</body></html>';
 }
 function topicLinks(topics) {
   return '<ul class="h-pills">'+topics.map(t=>'<li><a href="'+topicPath(t.slug)+'">'+escape(t.label)+'</a></li>').join('')+'</ul>';
@@ -155,7 +157,7 @@ function sectionBlock(section,articles) {
 function home(ctx) {
   let leads,featured,blocks;
   if(ctx.home) {
-    const byPath=new Map(ctx.all.map(a=>[a.path,a]));
+    const {byPath}=ctx;
     const pieces=group=>group.slots.map(slot=>byPath.get(slot.path)).filter(Boolean);
     const [opening,highlights,...rest]=ctx.home.groups;
     leads=pieces(opening);
@@ -218,7 +220,7 @@ export function buildPages(articles,options={}) {
   const topics=groupByTag(all,'topics');
   const monthKeys=[...new Set(all.map(a=>a.date.slice(0,7)))].sort().reverse();
   const years=[...new Set(monthKeys.map(m=>m.slice(0,4)))];
-  const ctx={all,categories,topics,months:monthKeys,menuTopics:menuTopics.map(s=>topics.get(s)).filter(Boolean),
+  const ctx={all,byPath:new Map(all.map(a=>[a.path,a])),categories,topics,months:monthKeys,menuTopics:menuTopics.map(s=>topics.get(s)).filter(Boolean),
     adventLink:options.adventLink || !!options.advent,home:options.home,featuredPaths:options.featuredPaths,bruixolaURL:options.bruixolaURL,
     consent:{measurementId:options.measurementId??'',publicSite:options.publicSite===true}};
   const pages=new Map();
