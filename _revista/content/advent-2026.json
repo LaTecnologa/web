@@ -696,6 +696,27 @@
             "url": "https://www.news1.kr/en/industry/1000020833"
           }
         ]
+      },
+      {
+        "caseId": "yazio",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 3,
+        "title": "La filtració de Yazio afecta uns 26,5 milions d’usuaris",
+        "summary": "L’autoritat de protecció de dades de Turíngia ha situat en uns 26,5 milions les persones afectades per la intrusió que Yazio va comunicar el dia 2. L’empresa ha confirmat que equival aproximadament al 23% dels usuaris mundials. Segons el perfil, les dades inclouen el correu, la data de naixement, el pes, l’alçada, els objectius alimentaris i informació de subscripció o facturació.",
+        "local": "Yazio no ha publicat el repartiment per països, de manera que no es pot quantificar l’afectació catalana. L’empresa diu que les contrasenyes i les dades bancàries no hi eren; un missatge que conegui el pes o una factura, però, encara pot venir amb carbó.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Yazio · Informació de seguretat per als usuaris afectats",
+            "url": "https://help.yazio.com/hc/en-us/articles/53342829722129-Important-Security-Update-from-Yazio"
+          },
+          {
+            "kind": "primera-ma",
+            "label": "Business Insider · Dades de l’autoritat de Turíngia i resposta de Yazio, 9 de desembre",
+            "url": "https://www.businessinsider.de/wirtschaft/cyberangriff-auf-yazio-wie-der-angriff-intern-ablief/g6yzxv6/"
+          }
+        ]
       }
     ],
     "10": [
@@ -2010,6 +2031,27 @@
             "url": "https://www.unibas.ch/de/Aktuell/Update.html"
           }
         ]
+      },
+      {
+        "caseId": "quest-quanum",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 4,
+        "title": "Quest Diagnostics confirma el robatori de dades mèdiques de 2,45 milions de persones",
+        "summary": "El laboratori nord-americà ha comunicat al regulador borsari que un intrús va obtenir informació del sistema Quanum, que els centres sanitaris fan servir per encarregar proves i consultar-ne els resultats. Segons cada persona, hi pot haver dades de contacte, número de la Seguretat Social dels EUA, proves encarregades, codis de diagnòstic, resultats i informació de l’assegurança mèdica.",
+        "local": "Quest diu que l’incident no ha interromput les operacions, però la combinació de dades d’identitat i salut eleva el risc de frau. L’afectació anunciada és als Estats Units i no consta cap incidència específica a Catalunya.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "SEC · Comunicació de Quest Diagnostics del 18 de desembre",
+            "url": "https://www.sec.gov/Archives/edgar/data/1022079/000094787126001111/ss7181133_8k.htm"
+          },
+          {
+            "kind": "original",
+            "label": "Quest Diagnostics · Avís sobre l’incident de Quanum",
+            "url": "https://www.questdiagnostics.com/links/quanum-notice"
+          }
+        ]
       }
     ],
     "19": [
@@ -2271,6 +2313,142 @@
             "kind": "context",
             "label": "Renascença · La CGD confirma la indisponibilitat dels canals digitals el 20 de desembre",
             "url": "https://rr.pt/noticia/economia/2026/12/20/aplicacao-caixa-geral-de-depositos-e-homebanking-em-baixo/498340/"
+          }
+        ]
+      },
+      {
+        "caseId": "dgt",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 2,
+        "title": "Un ciberatac a la DGT afecta l’aplicació miDGT i els tràmits de la seu electrònica",
+        "summary": "La Direcció General de Trànsit ha interromput alguns serveis per protegir els sistemes i les dades dels ciutadans. Aquest dilluns ha avisat que les limitacions poden durar uns quants dies i que anirà restablint els serveis a mesura que comprovi que són segurs. La DGT no ha precisat quan va començar l’atac ni ha confirmat cap robatori de dades.",
+        "local": "Si porteu el carnet de conduir i el permís de circulació al mòbil, aquests dies val la pena dur també els originals físics per si no podeu obrir miDGT.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "DGT · Comunicat sobre la interrupció dels serveis",
+            "url": "https://x.com/DGTes/status/2135038574185623824"
+          },
+          {
+            "kind": "primera-ma",
+            "label": "Europa Press · La DGT concreta quins serveis afecta l’atac",
+            "url": "https://www.europapress.es/motor/sector-00644/noticia-dgt-sufre-ciberataque-podria-provocar-limitaciones-algunos-servicios-proximos-dias-20261221174315.html"
+          },
+          {
+            "kind": "context",
+            "label": "DGT · Quins documents del conductor i del vehicle es poden consultar a miDGT",
+            "url": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/documentacion-de-un-vehiculo/que-documentacion-debes-llevar-en-tu-vehiculo"
+          },
+          {
+            "kind": "context",
+            "label": "3CatInfo · L’atac a la DGT i els altres incidents de la setmana",
+            "url": "https://www.3cat.cat/3catinfo/un-ciberatac-contra-la-dgt-afecta-lapp-midgt-i-la-seu-electronica/noticia/3446502/"
+          },
+          {
+            "kind": "context",
+            "label": "Cibercapitán · Captura d’un resultat de Google per a dgt.es amb text d’apostes, sense vincle provat amb l’atac",
+            "url": "https://x.com/cibercapitan/status/2135041811236139285"
+          }
+        ]
+      },
+      {
+        "caseId": "jr-east-jre-mall",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 3,
+        "title": "JR East confirma la filtració de dades de fins a 150.268 clients de JRE Mall",
+        "summary": "La companyia ferroviària japonesa ha comunicat que uns intrusos van obtenir dades de clients i de comandes de la seva botiga en línia. La informació inclou noms, adreces, telèfons, correus, productes comprats i dates de compra. JR East no ha detectat que s’hagin filtrat contrasenyes ni dades de targetes.",
+        "local": "JRE Mall és un servei japonès i JR East encara no ha detallat quants afectats hi ha fora del país. Si hi has comprat durant un viatge, un missatge que encerti la comanda o el lliurament encara pot ser fals: el Pare Noel tampoc no necessita la teva contrasenya.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "JR East · Comunicat del 21 de desembre sobre JRE Mall (PDF)",
+            "url": "https://www.jreast.co.jp/press/2026/20261221_ho02.pdf"
+          },
+          {
+            "kind": "primera-ma",
+            "label": "ITmedia · Comprovació del servei i dades del comunicat",
+            "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004252/"
+          }
+        ]
+      },
+      {
+        "caseId": "ivanti-itsm-cloud",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 3,
+        "occurredOn": "2026-12-17",
+        "ai": "atribució",
+        "title": "Ivanti atura el servei ITSM al núvol i afirma que els atacants van fer servir IA",
+        "summary": "Ivanti ha suspès tots els entorns al núvol del seu gestor de serveis informàtics després de detectar activitat sospitosa en diversos entorns. L’empresa afirma que l’atac automatitzat feia servir eines d’IA, com a mínim ARTEX, per abusar de funcions legítimes. No creu que s’hi hagi aprofitat cap vulnerabilitat desconeguda. També ha confirmat que credencials obtingudes durant l’atac s’han fet servir en un nombre limitat d’entorns de clients.",
+        "local": "Les organitzacions catalanes que utilitzin Ivanti ITSM Cloud han quedat sense servei mentre dura la contenció i han de seguir l’avís privat del fabricant. Només uns quants clients podrien tenir dades afectades, segons Ivanti: aquest tió encara s’està obrint.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Ivanti · Avís de l’incident d’ITSM Cloud, 21 de desembre",
+            "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+          },
+          {
+            "kind": "original",
+            "label": "Nomios · Activitat observada en integracions de Microsoft 365, 21 de desembre",
+            "url": "https://www.nomios.co.uk/news-blog/ivanti-itsm-incident-nomios-soc-findings-guidance/"
+          }
+        ]
+      },
+      {
+        "caseId": "casa-subscripcions",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 2,
+        "occurredOn": "2026-12-13",
+        "title": "Casa avisa que s’han filtrat correus i plans de subscripció dels clients",
+        "summary": "El servei de custòdia pròpia de bitcoin diu que un tercer va entrar al sistema de subscripcions i va accedir a correus electrònics, tipus de pla i dates d’alta i de venciment. Casa descarta que hi hagués claus, saldos, moviments, documents d’identitat, telèfons o adreces físiques.",
+        "local": "El tipus de subscripció pot ajudar a triar víctimes per a una estafa dirigida, encara que no reveli quants bitcoins tenen. Casa ha avisat tots els afectats i recorda que no truca per sorpresa ni demana contrasenyes o frases de recuperació: els Reis tampoc.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Casa · Explicació de la filtració publicada el 21 de desembre",
+            "url": "https://blog.casa.io/december-2026-data-incident/"
+          },
+          {
+            "kind": "primera-ma",
+            "label": "Crypto.news · Comunicat de Casa i dades exposades",
+            "url": "https://crypto.news/casa-bitcoin-customer-data-breach/"
+          }
+        ]
+      }
+    ],
+    "22": [
+      {
+        "caseId": "usps",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 2,
+        "title": "El servei postal dels EUA investiga un incident en plena cursa de paquets de Nadal",
+        "summary": "El servei postal nord-americà ha confirmat a Reuters que investiga i conté un incident de ciberseguretat. Un grup d’extorsió afirma haver robat diverses bases de dades, però no n’ha publicat mostres i Reuters no ho ha pogut verificar. USPS diu que no té indicis d’un atac generalitzat i que els sistemes continuen operatius.",
+        "local": "No hi ha cap afectació específica confirmada a Catalunya. Si espereu un paquet dels Estats Units, desconfieu dels missatges que aprofitin el soroll per demanar pagaments o credencials: el Pare Noel no cobra duanes amb un enllaç improvisat.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "Reuters · Resposta directa d’USPS, 22 de desembre a les 00.40 h de Barcelona",
+            "url": "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/"
+          }
+        ]
+      },
+      {
+        "caseId": "onada-sector-public-catala-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 3,
+        "title": "Trenta-dues entitats públiques catalanes notifiquen ciberatacs en només un mes",
+        "summary": "SER Catalunya ha sabut per fonts de l’Autoritat Catalana de Protecció de Dades que 32 ajuntaments, hospitals, escoles, universitats o col·legis professionals públics o concertats han notificat un atac entre el 21 de novembre i el 21 de desembre. En dos terços dels casos hi ha hagut accés i còpia de dades sense una petició de rescat, segons aquestes fonts.",
+        "local": "El recompte només inclou entitats que fan funcions públiques i no empreses privades. L’expert entrevistat atribueix l’onada a agents d’IA, però l’Autoritat no aporta proves tècniques que permetin confirmar-ho; per això no ho donem per acreditat. El gener pot portar estafes amb dades robades, un regal que ningú no havia posat a la carta.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "SER Catalunya · Dades facilitades per fonts de l’APDCAT, 22 de desembre",
+            "url": "https://cadenaser.com/cataluna/2026/12/22/allau-de-ciberatacs-a-organismes-publics-un-al-dia-en-lultim-mes-a-catalunya-sercat/"
           }
         ]
       }
