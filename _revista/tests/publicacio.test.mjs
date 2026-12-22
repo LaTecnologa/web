@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {compactHeaderStyles} from '../packages/hemeroteca/styles.mjs';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -49,6 +50,15 @@ test('publica una peça amb seccions i subapartats i la incorpora als índexs', 
       const head = (await readFile(join(root, index), 'utf8')).split('</head>')[0];
       assert.ok(head.includes('<link rel="icon" type="image/png" sizes="64x64" href="/marca/favicon.png">'), index);
       assert.ok(head.includes('<link rel="apple-touch-icon" href="/marca/favicon.png">'), index);
+    }
+  });
+
+  await t.test('les peces comparteixen la barra prima del calendari i conserven el peu complet', async () => {
+    for (const index of ['index.html', path + 'index.html', 'category/a-fons/index.html', 'hemeroteca/index.html', 'advent/index.html']) {
+      const page = await readFile(join(root, index), 'utf8');
+      const calendar = index === 'advent/index.html';
+      assert.equal(page.includes(compactHeaderStyles), calendar || index === path + 'index.html', index);
+      assert.equal(page.includes('.h-foot-grid{display:none}'), calendar, index);
     }
   });
 
