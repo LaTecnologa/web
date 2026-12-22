@@ -2438,6 +2438,53 @@
             "url": "https://www.aepd.es/documento/recomendaciones-recursos-proteccion-datos-personales.pdf"
           }
         ]
+      },
+      {
+        "caseId": "dgt",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 3,
+        "title": "Els atacants de la DGT haurien extret més de cent fitxers de la base de dades de denúncies",
+        "summary": "Fonts pròximes a la investigació situen l’atac el 6 de desembre. Segons han explicat a EFE, els intrusos van arribar als sistemes interns de la Direcció General de Trànsit i haurien copiat arxius comprimits amb informació de les denúncies. La DGT no ha confirmat el robatori ni ha donat cap xifra d’afectats.",
+        "local": "Una denúncia de trànsit identifica el vehicle i indica el lloc, el dia i l’hora de la presumpta infracció. Encara no se sap quines d’aquestes dades contindrien els fitxers. Si rebeu un missatge que us demana que pagueu una multa, comproveu la notificació pels canals oficials de la DGT.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "EFE a Infobae · Què expliquen les fonts de la investigació",
+            "url": "https://www.infobae.com/espana/agencias/2026/12/21/la-dgt-interrumpe-temporalmente-sus-servicios-tras-un-ciberataque/"
+          },
+          {
+            "kind": "context",
+            "label": "Llei de trànsit · Dades que han de constar en una denúncia (article 87)",
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a87"
+          },
+          {
+            "kind": "context",
+            "label": "DGT · Com es notifiquen les multes per correu postal o a la bústia electrònica",
+            "url": "https://www.dgt.es/nuestros-servicios/multas-y-sanciones/como-y-donde-quieres-que-te-notifiquemos-tus-multas"
+          }
+        ]
+      },
+      {
+        "caseId": "kutxabank",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 2,
+        "title": "Kutxabank detecta un accés no autoritzat a formularis de contacte amb dades personals",
+        "summary": "Uns intrusos han accedit a formularis de contacte de Kutxabank allotjats als servidors d’un proveïdor. Segons les primeres comprovacions del banc, els formularis contenien dades personals però no dades bancàries. L’entitat ha començat a avisar els afectats mentre investiga l’abast de l’atac.",
+        "local": "Si us truquen arran de l’incident, el número que veieu a la pantalla pot ser el del banc encara que la trucada sigui falsa. Kutxabank recorda que mai no us demanarà el PIN ni les claus per telèfon, correu electrònic, SMS o WhatsApp.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "EFE · La nota de Kutxabank sobre els formularis afectats",
+            "url": "https://efe.com/economia/2026-12-21/kutxabank-incidencia-seguridad-servidores-formularios/"
+          },
+          {
+            "kind": "primera-ma",
+            "label": "Europa Press · Els avisos als afectats i les recomanacions del banc",
+            "url": "https://www.europapress.es/euskadi/noticia-kutxabank-activa-protocolos-seguridad-detectar-acceso-malicioso-no-autorizado-20261221214948.html"
+          }
+        ]
       }
     ],
     "22": [
