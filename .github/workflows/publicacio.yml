@@ -2,7 +2,7 @@ name: Publicació de la revista
 on:
   push:
     branches: [master]
-    paths: ['_revista/publicacio.json']
+    paths: ['_revista/publicacio.json', '_revista/content/advent-2026.json']
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,16 +17,33 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: master
-      - run: |
-          node _revista/desplega.mjs
-          python3 _revista/retira-feeds.py
+          fetch-depth: 0
+      - name: Genera el calendari o la revista sencera
+        env:
+          ABANS: ${{ github.event.before }}
+        run: |
+          canvis=''
+          if [[ "$GITHUB_EVENT_NAME" == push && ! "$ABANS" =~ ^0+$ ]]; then
+            canvis=$(git diff --name-only "$ABANS" "$GITHUB_SHA")
+          fi
+          if [[ "$canvis" == '_revista/content/advent-2026.json' ]]; then
+            node _revista/desplega-advent.mjs
+            git add -- advent/index.html
+            echo 'RUTA=advent/' >> "$GITHUB_ENV"
+            echo 'FITXER=advent/index.html' >> "$GITHUB_ENV"
+          else
+            node _revista/desplega.mjs
+            python3 _revista/retira-feeds.py
+            git add -A
+            echo 'RUTA=publicacio.json' >> "$GITHUB_ENV"
+            echo 'FITXER=publicacio.json' >> "$GITHUB_ENV"
+          fi
       - name: Desa la revista i desplega a Pages
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A
           if ! git diff --cached --quiet; then
             git commit -m 'Regenera les pàgines de la revista'
             git push origin HEAD:master
@@ -35,7 +52,7 @@ jobs:
       - name: Comprova la versió que serveix tecnologa.cat
         run: |
           for i in {1..60}; do
-            if curl -fsSL "https://tecnologa.cat/publicacio.json?build=$GITHUB_RUN_ID-$i" | cmp -s publicacio.json -; then exit 0; fi
+            if curl -fsSL "https://tecnologa.cat/$RUTA?build=$GITHUB_RUN_ID-$i" | cmp -s "$FITXER" -; then exit 0; fi
             sleep 10
           done
           exit 1
