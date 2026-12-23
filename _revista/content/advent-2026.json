@@ -2725,6 +2725,24 @@
           }
         ]
       }
+    ],
+    "23": [
+      {
+        "caseId": "petbarn",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 2,
+        "title": "Petbarn avisa d’un accés a la base de dades de clients",
+        "summary": "La cadena australiana de botigues per a animals ha comunicat als afectats que algú va accedir a una base de dades entre el 18 i el 19 de desembre. La informació pot incloure dades de contacte, adreces i informació parcial de pagament; no s’hi guardaven números complets de targeta, codis de seguretat ni contrasenyes de PayPal.",
+        "local": "No hi ha cap afectació específica confirmada a Catalunya. Petbarn diu que les botigues i la venda en línia funcionen amb normalitat; els estafadors, mentrestant, poden intentar disfressar un missatge amb corretja i picarol.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "Daily Telegraph · Correu de Greencross als clients afectats, 23 de desembre",
+            "url": "https://www.dailytelegraph.com.au/news/nsw/retail-giant-petbarn-confirms-data-breach-as-cyber-attackers-access-customer-records/news-story/fda6acda8882410e2c48d4bcdf691724"
+          }
+        ]
+      }
     ]
   }
 }
