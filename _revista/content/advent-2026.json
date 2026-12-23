@@ -2052,6 +2052,27 @@
             "url": "https://www.questdiagnostics.com/links/quanum-notice"
           }
         ]
+      },
+      {
+        "caseId": "hmrc-2023-ico",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 3,
+        "title": "El regulador britànic retreu a Hisenda haver deixat exposats 8,5 milions de noms i adreces",
+        "summary": "L’autoritat britànica de protecció de dades ha amonestat HMRC perquè un atacant va aprofitar el setembre del 2023 una vulnerabilitat que feia gairebé sis anys que tenia correcció disponible. Es van copiar els noms i les adreces d’uns 8,5 milions de persones; no es va accedir als comptes fiscals i no consta cap frau o pèrdua econòmica vinculada al cas.",
+        "local": "No hi ha cap afectació específica confirmada a Catalunya. El cas recorda que publicar una correcció no protegeix ningú fins que l’organització actualitza el programa: sis Nadals donen per a massa pols digital.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "ICO · Amonestació a HMRC publicada el 18 de desembre",
+            "url": "https://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/"
+          },
+          {
+            "kind": "original",
+            "label": "ICO · Resolució completa sobre HMRC (PDF)",
+            "url": "https://ico.org.uk/media2/wsuewlip/hmrc-reprimand.pdf"
+          }
+        ]
       }
     ],
     "19": [
@@ -2528,6 +2549,28 @@
             "url": "https://radiovalira.ad/2026/12/21/lapda-vol-esclarir-el-desti-de-les-dades-personals-sostretes-de-la-cass/"
           }
         ]
+      },
+      {
+        "caseId": "sompo-japan-i-entry",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 4,
+        "occurredOn": "2026-12-04",
+        "title": "Sompo Japan eleva a 27,57 milions els registres que podrien haver quedat exposats",
+        "summary": "L’asseguradora japonesa ha confirmat que un intrús va accedir durant prop de quinze hores al sistema d’enquestes i-entry del proveïdor Scala Communications. El màxim inclou 11,62 milions de registres amb dades identificatives i fins a 960.000 camps de comentari que poden contenir informació de salut; una mateixa persona pot aparèixer més d’una vegada.",
+        "local": "Sompo encara comprova a qui correspon cada registre i no ha detectat publicació ni ús indegut de les dades. No hi ha cap impacte específic confirmat a Catalunya, però el sac és prou gros perquè el proveïdor també hagi de passar comptes.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Sompo Japan · Segon comunicat sobre la filtració d’i-entry, 21 de desembre (PDF)",
+            "url": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf"
+          },
+          {
+            "kind": "original",
+            "label": "Scala Communications · Avís sobre l’accés no autoritzat a i-entry",
+            "url": "https://scala-com.jp/news/2026/12-1/"
+          }
+        ]
       }
     ],
     "22": [
@@ -2597,6 +2640,88 @@
             "kind": "context",
             "label": "BBC · Confirmació inicial de l’incident i sistemes desconnectats el 9 de desembre",
             "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo"
+          }
+        ]
+      },
+      {
+        "caseId": "occident-2026",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 2,
+        "title": "Occident avisa d’un accés a noms de clients i tipus de pòlissa",
+        "summary": "L’asseguradora amb seu a Sant Cugat ha confirmat un accés no autoritzat a bases de dades amb el nom i els cognoms d’alguns assegurats i el tipus de pòlissa contractada. Diu que no s’hi han vist afectats comptes bancaris, targetes, contrasenyes, dades de contacte ni altres dades identificatives de les pòlisses.",
+        "local": "Occident ha avisat l’Agència Espanyola de Protecció de Dades i els clients afectats. Saber quin segur té algú pot donar credibilitat a una suplantació: si un missatge coneix la pòlissa, no vol dir que vingui del vostre agent ni dels Reis.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "Europa Press · Comunicat d’Occident sobre l’accés no autoritzat, 22 de desembre",
+            "url": "https://www.europapress.es/economia/finanzas-00340/noticia-occident-sufre-acceso-no-autorizado-datos-personales-tipos-poliza-contratados-20261222132007.html"
+          },
+          {
+            "kind": "context",
+            "label": "ARA · Afectació d’Occident i seu de Sant Cugat",
+            "url": "https://www.ara.cat/economia/tecnologia/nous-ciberatacs-occident-l-olivera_25_5951460.html"
+          }
+        ]
+      },
+      {
+        "caseId": "olivera-cooperativa",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 2,
+        "title": "L’Olivera investiga un atac al web i a la botiga virtual",
+        "summary": "La cooperativa de Vallbona de les Monges ha informat d’un incident de seguretat que ha afectat el web i possiblement la botiga en línia. Ha reforçat els sistemes i no té constància que s’hagin extret dades personals, però encara no pot descartar cap accés no autoritzat.",
+        "local": "És un servei de proximitat i la investigació continua. Si heu comprat a la botiga, desconfieu dels missatges inesperats sobre comandes o pagaments: el vi pot ser de confiança i l’enllaç, no.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "ARA · Informació comunicada per L’Olivera el 22 de desembre",
+            "url": "https://www.ara.cat/economia/tecnologia/nous-ciberatacs-occident-l-olivera_25_5951460.html"
+          }
+        ]
+      },
+      {
+        "caseId": "ccijp-periodistes",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 3,
+        "occurredOn": "2026-12-21",
+        "title": "La comissió francesa de la targeta de premsa confirma el robatori de dades de periodistes",
+        "summary": "La CCIJP ha confirmat que l’accés a un perfil compromès va permetre consultar informació d’altres comptes. Segons cada expedient, les dades inclouen noms, pseudònims, fotografies, dates i llocs de naixement, nacionalitats, adreces, correus i telèfons; no s’hi inclouen dades bancàries. La plataforma continua suspesa mentre se’n fa una auditoria independent.",
+        "local": "Reporters Sense Fronteres ha comprovat les dades de diversos treballadors i alerta de riscos d’assetjament, suplantació i agressions. No consta cap periodista català afectat, però una filtració així pot convertir la nadala en una amenaça molt real.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Reporters Sense Fronteres · Verificació de dades i denúncia anunciada",
+            "url": "https://rsf.org/fr/france-rsf-va-saisir-la-justice-pour-vol-de-donn%C3%A9es-personnelles-de-journalistes-et-doxxing-%C3%A0-la"
+          },
+          {
+            "kind": "primera-ma",
+            "label": "Le Monde · Confirmació i comunicat de la CCIJP, 22 de desembre",
+            "url": "https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html"
+          }
+        ]
+      },
+      {
+        "caseId": "pymilvus-3-0-6",
+        "news": "esdeveniment",
+        "fact": "ciberatac",
+        "severity": 3,
+        "occurredOn": "2026-12-22",
+        "ai": "recerca",
+        "title": "Una versió maliciosa de PyMilvus arriba a PyPI durant mitja hora",
+        "summary": "La versió 3.0.6 del connector oficial de Python per a la base de dades Milvus es va publicar amb codi dissenyat per recollir credencials del núvol, de repositoris i d’eines d’IA. Socket la va detectar amb el seu escàner d’IA tres minuts i mig després de la publicació. La versió es va retirar i les anàlisis coincideixen que dos errors van impedir que enviés les dades.",
+        "local": "Milvus s’utilitza en cercadors semàntics i sistemes RAG, també a Catalunya. Qui hagi instal·lat la 3.0.6 l’ha d’eliminar i tornar a una versió neta, reconstruir els entorns i renovar les credencials accessibles: aquest paquet duia carbó de debò.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Socket · Detecció i anàlisi de la versió maliciosa de PyMilvus",
+            "url": "https://www.socket.dev/blog/pymilvus-compromise"
+          },
+          {
+            "kind": "original",
+            "label": "PyMilvus a GitHub · Confirmació de la retirada i resposta dels mantenidors",
+            "url": "https://github.com/milvus-io/pymilvus/issues/4037"
           }
         ]
       }
