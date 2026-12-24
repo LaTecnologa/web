@@ -2800,6 +2800,28 @@
             "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
           }
         ]
+      },
+      {
+        "caseId": "endesa-provider-breach",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 3,
+        "occurredOn": "2026-12-09",
+        "title": "Un proveïdor d’Endesa exposa el DNI i les dades de contacte de clients",
+        "summary": "Endesa avisa que un atac al servei de signatura digital va permetre extreure noms, telèfons, correus i DNI. Les dades bancàries no hi van entrar, però el tió del frau ja té prou llenya per provar suplantacions.",
+        "local": "Afecta clients d’Endesa Energía i Energía XXI a Catalunya i a la resta de l’Estat.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "À Punt, avís d’Endesa als clients",
+            "url": "https://www.apuntmedia.es/noticies/societat/endesa-denuncia-un-ciberatac-un-proveidors-robatori-dades-personals-clients_1_1917937.html"
+          },
+          {
+            "kind": "context",
+            "label": "Servimedia",
+            "url": "https://www.servimedia.es/noticias/endesa-avisa-ciberataque-uno-proveedores-ha-comprometido-datos-clientes/1413753603"
+          }
+        ]
       }
     ]
   }
