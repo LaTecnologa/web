@@ -2743,6 +2743,64 @@
           }
         ]
       }
+    ],
+    "24": [
+      {
+        "caseId": "servicenow-cve-2026-138442",
+        "news": "anunci",
+        "fact": "vulnerabilitat",
+        "severity": 4,
+        "occurredOn": "2026-12-22",
+        "title": "CISA incorpora una vulnerabilitat crítica explotada de ServiceNow a KEV",
+        "summary": "CVE-2026-138442 permet sortir de la sandbox i executar codi sense autenticació; ServiceNow confirma explotació limitada i recomana actualitzar els entorns autogestionats.",
+        "local": "Global",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "CISA KEV",
+            "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          },
+          {
+            "kind": "context",
+            "label": "ServiceNow",
+            "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+          }
+        ]
+      },
+      {
+        "caseId": "omaha-ransomware-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 3,
+        "occurredOn": "2026-12-13",
+        "title": "Omaha confirma un ransomware amb dades de prop de 500.000 residents",
+        "summary": "La ciutat i el comtat confirmen extorsió i robatori de dades relacionades amb gairebé 500.000 residents.",
+        "local": "Omaha, Nebraska, EUA",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "The Record",
+            "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+          }
+        ]
+      },
+      {
+        "caseId": "cegid-franca-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 2,
+        "occurredOn": "2026-12-22",
+        "title": "Un ciberatac a Cegid deriva en proves sobre comptes bancaris",
+        "summary": "Cegid atura dues plataformes de connexió bancària i un client informa d’intents de prova sobre comptes empresarials.",
+        "local": "França",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "The Record",
+            "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+          }
+        ]
+      }
     ]
   }
 }
