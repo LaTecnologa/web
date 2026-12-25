@@ -2823,6 +2823,75 @@
           }
         ]
       }
+    ],
+    "25": [
+      {
+        "caseId": "som-energia-2026",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 2,
+        "occurredOn": "2026-12-24",
+        "title": "Som Energia avisa d’una exposició de dades de clients",
+        "summary": "La cooperativa afirma que ha resolt la bretxa, però s’hi van poder consultar nom, correu, NIF, número de soci, codi postal i tipus de contracte. Aquest conjunt facilita suplantacions creïbles.",
+        "local": "Som Energia té la seu a Girona i clients arreu del domini lingüístic; convé verificar qualsevol missatge pels canals oficials.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "À Punt · avís als clients de Som Energia",
+            "url": "https://www.apuntmedia.es/noticies/societat/cooperativa-som-energia-patix-un-ciberatac-deixa-exposades-dades-personals-clients_1_1918028.html"
+          }
+        ]
+      },
+      {
+        "caseId": "smb-cve-2026-126983",
+        "news": "anunci",
+        "fact": "vulnerabilitat",
+        "severity": 2,
+        "occurredOn": "2026-12-24",
+        "title": "Microsoft publica mesures per a una vulnerabilitat de signatura SMB",
+        "summary": "La reutilització d’un nonce a SMB 3.1.1 pot permetre falsificar missatges signats i llegir, modificar o suprimir fitxers. Hi ha una prova de concepte, però no consta explotació activa.",
+        "local": "Afecta versions de Windows 11 i Windows Server; cal aplicar les mitigacions de l’avís de Microsoft que enllaça l’alerta oficial.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "NHS England Digital · CC-4929",
+            "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4929"
+          }
+        ]
+      },
+      {
+        "caseId": "anacron-backdoor-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 3,
+        "title": "Google Security detecta una porta del darrere a anacron",
+        "summary": "Les versions 2.3-46 a 2.3-53 poden executar com a root una càrrega de 4 KB que coincideixi amb un hash amagat. Els investigadors han reproduït el comportament i ho han comunicat a Debian.",
+        "local": "Les persones i administradors de sistemes Debian han de comprovar la versió instal·lada i seguir les indicacions de la distribució; l’abast real encara no consta.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Google Security a oss-security",
+            "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+          }
+        ]
+      },
+      {
+        "caseId": "airdrop-cve-2026-114015",
+        "news": "anunci",
+        "fact": "vulnerabilitat",
+        "severity": 3,
+        "occurredOn": "2026-12-24",
+        "title": "Una fallada de TLS converteix AirDrop en una cadena sense clic",
+        "summary": "Calif demostra que la fallada CVE-2026-114015 permet suplantar un dispositiu de confiança perquè l’iPhone accepti i obri un fitxer automàticament. Apple l’ha corregida a iOS 27.3.1.",
+        "local": "Els usuaris d’iPhone han d’instal·lar l’actualització de seguretat; el mode d’aïllament impedeix l’acceptació automàtica, però no corregeix la suplantació.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Calif · AirDrop Me If You Can",
+            "url": "https://calif.io/research/airdrop"
+          }
+        ]
+      }
     ]
   }
 }
