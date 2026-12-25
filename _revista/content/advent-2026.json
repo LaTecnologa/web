@@ -2891,6 +2891,57 @@
             "url": "https://calif.io/research/airdrop"
           }
         ]
+      },
+      {
+        "caseId": "suez-franca-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 2,
+        "title": "SUEZ suspèn almenys 24 portals d’aigua després d’un ciberatac",
+        "summary": "Una investigació ha comprovat 30 portals francesos i n’ha trobat 24 amb un avís de suspensió pel ciberatac. Encara no s’ha confirmat cap robatori de dades ni afectació del subministrament: el tió digital, de moment, només ha fet caure la finestreta web.",
+        "local": "L’incident afecta serveis d’aigua a França i és rellevant per als operadors que comparteixen plataformes. Els centres d’atenció continuen disponibles i no hi ha proves públiques que els sistemes industrials hagin quedat afectats.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "Investigació de FrenchBreaches",
+            "url": "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h"
+          }
+        ]
+      },
+      {
+        "caseId": "corea-duanes-2026",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 3,
+        "occurredOn": "2026-12-22",
+        "ai": "atribució",
+        "title": "Corea del Sud avisa 860.000 viatgers per una intrusió que atribueix a IA",
+        "summary": "L’agència de duanes diu que podrien haver quedat exposats noms, dates de naixement, els tres primers caràcters del passaport i dades de declaracions i família. Va detectar la intrusió dimarts i sospita que s’hi va fer servir IA, però no n’ha publicat proves: aquesta etiqueta encara no porta llaç de confirmació.",
+        "local": "Les dades de viatge i passaport poden facilitar fraus dirigits. L’atribució a la IA és de l’entitat afectada i continua sense demostració pública.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "Avís de duanes recollit per Yonhap",
+            "url": "https://en.yna.co.kr/view/AEN20261225002551320"
+          }
+        ]
+      },
+      {
+        "caseId": "zerotier-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 3,
+        "occurredOn": "2026-12-21",
+        "title": "ZeroTier recomana recrear les xarxes després d’un accés no autoritzat",
+        "summary": "ZeroTier diu que l’accés va afectar la xarxa interna, una base de dades i informació limitada de facturació, i que unes claus de control podrien haver quedat exposades. No hi ha proves que s’hagin consultat o utilitzat. La recomanació oficial és recrear les xarxes i tornar a configurar l’autenticació multifactor: canvi de garlanda abans que faci curtcircuit.",
+        "local": "ZeroTier s’utilitza per administrar xarxes i accessos remots. Les organitzacions catalanes que en depenen han de seguir la recuperació oficial i revisar els accessos, sense donar per fet que les claus hagin estat utilitzades.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Avís de seguretat de ZeroTier",
+            "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+          }
+        ]
       }
     ]
   }
