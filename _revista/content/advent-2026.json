@@ -2943,6 +2943,59 @@
           }
         ]
       }
+    ],
+    "26": [
+      {
+        "caseId": "ikea-yotpo-2026",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 2,
+        "occurredOn": "2026-12-25",
+        "title": "Un atac a Yotpo exposa dades de clients d’Ikea",
+        "summary": "Noms, correus i dades de comandes de clients antics van quedar exposats; Ikea alerta de phishing.",
+        "local": "Clients d’Ikea a Espanya han rebut l’avís.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "3CatInfo recull l’avís enviat per Ikea",
+            "url": "https://www.3cat.cat/3catinfo/ikea-alerta-que-un-ciberatac-a-un-proveidor-ha-exposat-dades-personals-dels-clients/noticia/3447082/"
+          }
+        ]
+      },
+      {
+        "caseId": "iberia-equipatge-2026",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 2,
+        "occurredOn": "2026-12-25",
+        "title": "Una bretxa al sistema d’equipatge perdut d’Iberia exposa dades de viatgers",
+        "summary": "L’accés va afectar dades de contacte, bitllet, trajecte, lliurament i etiquetes.",
+        "local": "L’aerolínia ha avisat passatgers.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "À Punt recull la comunicació d’Iberia",
+            "url": "https://www.apuntmedia.es/noticies/economia/video-ciberatacs-donen-treva-iberia-ikea-son-ultimes-comunicar-incidents-han-deixat-exposades-dades-clients_1_1918166.html"
+          }
+        ]
+      },
+      {
+        "caseId": "coinbase-exploit-nadal-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 3,
+        "occurredOn": "2026-12-25",
+        "title": "Coinbase confirma un exploit el dia de Nadal",
+        "summary": "Coinbase diu que els fons són segurs; els informes de retirades per 80 milions no estan confirmats.",
+        "local": "Els usuaris han de seguir els canals oficials.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "Cointelegraph recull la confirmació de Coinbase",
+            "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+          }
+        ]
+      }
     ]
   }
 }
