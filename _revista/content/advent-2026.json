@@ -2995,6 +2995,72 @@
             "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
           }
         ]
+      },
+      {
+        "caseId": "mount-alvernia-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 2,
+        "title": "Un hospital de Singapur investiga un incident informàtic",
+        "summary": "Mount Alvernia confirma que investiga un incident de seguretat informàtica i l’agència estatal CSA l’assessora. Encara no se sap si hi ha dades o serveis afectats: el tió, de moment, no porta conclusions.",
+        "local": "No consta impacte a Catalunya. El cas recorda als centres sanitaris que cal mantenir els sistemes actualitzats, segmentar accessos i tenir plans de continuïtat.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "Comunicació de Mount Alvernia recollida per CNA",
+            "url": "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371"
+          }
+        ]
+      },
+      {
+        "caseId": "lion-travel-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 2,
+        "occurredOn": "2026-12-24",
+        "title": "Lion Travel detecta un accés no autoritzat",
+        "summary": "L’agència de viatges taiwanesa diu que el 24 de desembre algú va entrar sense permís en una part dels sistemes. Els viatges continuen amb normalitat i no hi ha cap filtració confirmada: aquest paquet nadalenc encara s’està obrint.",
+        "local": "No consta afectació a Catalunya. Qui tingui reserves amb l’empresa ha de vigilar comunicacions sospitoses i consultar només els canals oficials.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "Comunicació borsària de Lion Travel recollida per CyberPlux",
+            "url": "https://cyberplux.com/en/advisories/tw-lion-travel-2731-partial-systems-unauthorized-access-2026-12"
+          }
+        ]
+      },
+      {
+        "caseId": "esmt-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 2,
+        "title": "ESMT confirma un atac als sistemes",
+        "summary": "El fabricant taiwanès ESMT confirma un atac. Un actor afirma que n’ha extret dades, però l’empresa no ho ha confirmat: una cosa és el carbó reivindicat i una altra, el que es pot provar.",
+        "local": "No consta afectació directa a Catalunya. Clients i proveïdors han de desconfiar de missatges inesperats i verificar qualsevol canvi de pagament pels canals habituals.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "Comunicació d’ESMT recollida per CyberPlux",
+            "url": "https://cyberplux.com/en/advisories"
+          }
+        ]
+      },
+      {
+        "caseId": "corea-nord-ia-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 3,
+        "ai": "atribució",
+        "title": "Una investigació documenta l’ús d’IA en operacions nord-coreanes",
+        "summary": "Operadors atribuïts a Corea del Nord haurien fet servir serveis d’IA nord-americans per obtenir imatges, fitxers i criptomonedes. L’atribució depèn de la investigació citada: els Reis no porten certeses que la font encara no té.",
+        "local": "No consta afectació directa a Catalunya, però el cas mostra que eines comercials d’IA també poden accelerar el frau i el robatori digital.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Investigació de The Wall Street Journal",
+            "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+          }
+        ]
       }
     ]
   }
