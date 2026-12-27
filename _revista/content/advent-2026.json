@@ -3080,6 +3080,41 @@
             "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
           }
         ]
+      },
+      {
+        "caseId": "singapur-aof-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 3,
+        "ai": "atribució",
+        "title": "Singapur vincula una onada de filtracions a eines ofensives amb IA",
+        "summary": "La policia i l’agència de ciberseguretat afirmen que marcs amb agents d’IA s’han utilitzat per trobar credencials exposades, configuracions febles i aplicacions mal protegides. Han identificat possibles implicats, però la investigació continua: l’estrella encara no assenyala cap culpable definitiu.",
+        "local": "No consta afectació directa a Catalunya. Les organitzacions han de corregir els errors coneguts, retirar secrets dels serveis públics i revisar els accessos abans que els automatitzi algú altre.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "Declaració conjunta de la policia i la CSA recollida per Channel NewsAsia",
+            "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
+          }
+        ]
+      },
+      {
+        "caseId": "xina-pagaments-ia-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 3,
+        "occurredOn": "2026-12-24",
+        "ai": "indicis",
+        "title": "Un atac afecta més de cinquanta empreses de pagaments xineses",
+        "summary": "Segons la investigació de Caixin recollida per Reuters, els atacants van entrar en comptes de liquidació i van enviar ordres de transferència fraudulentes; almenys una empresa hauria perdut milions de iuans. L’ús d’IA forma part de la investigació periodística, no d’una confirmació pública de les entitats: cap llacet converteix l’indici en certesa.",
+        "local": "No consta afectació directa a Catalunya. Les empreses que connecten programes de gestió amb la banca han de limitar permisos, verificar les ordres i revisar canvis inesperats en codis i comptes.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Reuters sobre la investigació de Caixin",
+            "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/"
+          }
+        ]
       }
     ]
   }
