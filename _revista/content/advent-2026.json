@@ -3062,6 +3062,25 @@
           }
         ]
       }
+    ],
+    "27": [
+      {
+        "caseId": "proxmox-cve-2026-157312",
+        "news": "anunci",
+        "fact": "vulnerabilitat",
+        "severity": 4,
+        "occurredOn": "2026-12-22",
+        "title": "Proxmox corregeix una escalada crítica de contenidor a arrel de l’amfitrió",
+        "summary": "CVE-2026-157312 afecta spiceterm anterior a 3.4.3 i permet que un usuari amb accés a la consola d’un contenidor comprometi l’host.",
+        "local": "Els administradors de Proxmox VE han d’actualitzar spiceterm a la versió 3.4.3 o posterior i revisar qui té accés a consoles de contenidors.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "StepSecurity",
+            "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+          }
+        ]
+      }
     ]
   }
 }
