@@ -3116,6 +3116,41 @@
           }
         ]
       }
+    ],
+    "28": [
+      {
+        "caseId": "orlando-health-artex-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 3,
+        "ai": "atribució",
+        "title": "Orlando Health confirma un atac amb ARTEX",
+        "summary": "Orlando Health confirma l’ús de l’eina ARTEX en un atac que manté sistemes fora de servei i força mesures temporals en paper.",
+        "local": "Estats Units",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+          }
+        ]
+      },
+      {
+        "caseId": "universitat-arizona-2026",
+        "news": "esdeveniment",
+        "fact": "ciberatac",
+        "severity": 3,
+        "title": "La Universitat d’Arizona pateix una interrupció generalitzada",
+        "summary": "La Universitat d’Arizona manté fora de servei els sistemes centrals, inclosos Wi-Fi, Microsoft 365 i plataformes docents.",
+        "local": "Estats Units",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "University of Arizona",
+            "url": "https://it.arizona.edu/incident"
+          }
+        ]
+      }
     ]
   }
 }
