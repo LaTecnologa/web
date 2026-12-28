@@ -3185,6 +3185,46 @@
             "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
           }
         ]
+      },
+      {
+        "caseId": "ansible-galaxy-2026",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 4,
+        "occurredOn": "2026-12-26",
+        "ai": "indicis",
+        "title": "Ansible Galaxy queda fora de servei després d’un compromís",
+        "summary": "Lava i l’equip comunitari d’Ansible confirmen un incident al registre oficial. El risc és que col·leccions manipulades arribessin a cadenes d’automatització; Red Hat encara investiga i no hi ha una atribució tancada a la IA.",
+        "local": "No consta afectació directa a Catalunya, però qualsevol equip que descarregui col·leccions d’Ansible ha de revisar-ne la integritat i les credencials associades: el tió prefereix artefactes verificats.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Informe de LAVA Security",
+            "url": "https://lava.security/blog/ansible-galaxy-compromise"
+          }
+        ]
+      },
+      {
+        "caseId": "mistral-vibe-2026",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 3,
+        "occurredOn": "2026-11-04",
+        "title": "Mistral avisa d’un accés a sandboxes de Vibe",
+        "summary": "Un nombre limitat de sandboxes creats els dies 3 i 4 de novembre va quedar exposat a un accés no autoritzat. Podien contenir codi, fitxers i historial de sessions; Mistral no pot confirmar què es va copiar i ha revocat credencials.",
+        "local": "No consta afectació directa a Catalunya, però els usuaris de Vibe han de substituir secrets que hi haguessin guardat i revisar els seus comptes.",
+        "sources": [
+          {
+            "kind": "primera-ma",
+            "label": "Confirmació de Mistral recollida per Reuters",
+            "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
+          },
+          {
+            "kind": "context",
+            "label": "SecurityWeek",
+            "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+          }
+        ]
       }
     ]
   }
