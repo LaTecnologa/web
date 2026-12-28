@@ -3150,6 +3150,41 @@
             "url": "https://it.arizona.edu/incident"
           }
         ]
+      },
+      {
+        "caseId": "openssh-10-7-2026",
+        "news": "anunci",
+        "fact": "vulnerabilitat",
+        "severity": 3,
+        "occurredOn": "2026-12-28",
+        "ai": "recerca",
+        "title": "OpenSSH 10.7 corregeix una bona garlanda de vulnerabilitats",
+        "summary": "OpenSSH publica la versió 10.7 amb tres correccions de seguretat prioritàries i moltes altres de menor abast. El projecte actualitzarà més sovint perquè la descoberta assistida per IA també pot arribar als atacants.",
+        "local": "Internacional",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "OpenSSH",
+            "url": "https://www.openssh.org/releasenotes.html"
+          }
+        ]
+      },
+      {
+        "caseId": "starlink-terminal-40c3-2026",
+        "news": "anunci",
+        "fact": "vulnerabilitat",
+        "severity": 3,
+        "occurredOn": "2026-12-28",
+        "title": "Una recerca obre el terminal Starlink sense tocar-lo",
+        "summary": "Investigadors del 40C3 documenten una cadena de vulnerabilitats que permet obtenir control total d’un terminal Starlink des de la mateixa xarxa local. SpaceX ja ha aplicat correccions.",
+        "local": "Internacional",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "40C3",
+            "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
+          }
+        ]
       }
     ]
   }
