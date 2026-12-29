@@ -3227,6 +3227,95 @@
         ]
       }
     ],
-    "29": []
+    "29": [
+      {
+        "caseId": "google-gemini-code-theft-2026-12-29",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 4,
+        "occurredOn": "2026-12-29",
+        "title": "Google confirma el robatori de codi de dos models Gemini",
+        "summary": "Una intrusió en un entorn de proves va permetre copiar codi de dos models Gemini. Google diu que no hi ha indicis d’accés a dades de clients ni de manipulació dels models.",
+        "local": "Impacte català indirecte: afecta la confiança en entorns de proves d’IA; no consta afectació local.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Google: Unauthorized exfiltration from a testing environment",
+            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+          },
+          {
+            "kind": "context",
+            "label": "Reuters",
+            "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+          }
+        ]
+      },
+      {
+        "caseId": "aeat-accessos-no-autoritzats-2026-12-29",
+        "news": "anunci",
+        "fact": "filtració",
+        "severity": 4,
+        "occurredOn": "2026-12-29",
+        "title": "L’Agència Tributària actualitza l’avís per nous accessos no autoritzats",
+        "summary": "L’AEAT diu que el 26 de desembre es van consultar noms, cognoms, domicilis fiscals i dates de naixement, i que ha bloquejat els formularis afectats.",
+        "local": "Impacte català directe potencial: hi ha contribuents catalans entre els usuaris de la Seu electrònica estatal. L’avís alerta de possibles enganys.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Agència Tributària: actualització de l’avís",
+            "url": "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2026/diciembre/29/actualizacion-aviso-17-diciembre-sobre-electronica.html"
+          },
+          {
+            "kind": "context",
+            "label": "ARA",
+            "url": "https://www.ara.cat/economia/tecnologia/l-agencia-tributaria-avisa-d-nou-ciberatac-seves-dades_1_5956582.html"
+          }
+        ]
+      },
+      {
+        "caseId": "halopsa-cve-2026-160777-2026-12-29",
+        "news": "anunci",
+        "fact": "vulnerabilitat",
+        "severity": 4,
+        "occurredOn": "2026-12-29",
+        "title": "HaloPSA: vulnerabilitat crítica explotada activament",
+        "summary": "NHS England Digital confirma explotació de la vulnerabilitat crítica CVE-2026-160777 en instal·lacions autogestionades i demana actualitzar el programa.",
+        "local": "Impacte català no quantificat: pot afectar organitzacions que gestionin serveis amb HaloPSA; no consta cap víctima catalana.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "NHS England Digital CC-4931",
+            "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4931"
+          },
+          {
+            "kind": "context",
+            "label": "CVE Record",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-160777"
+          }
+        ]
+      },
+      {
+        "caseId": "papercut-ng-mf-update-2026-12-29",
+        "news": "anunci",
+        "fact": "vulnerabilitat",
+        "severity": 4,
+        "occurredOn": "2026-12-29",
+        "title": "PaperCut publica actualitzacions urgents després d’atacs dirigits",
+        "summary": "PaperCut publica les versions 26.0.8 i 25.0.15 després d’informar d’atacs dirigits contra servidors exposats i d’una cadena de vulnerabilitats que pot permetre execució remota. Cal actualitzar el programa.",
+        "local": "Impacte català no quantificat: PaperCut és present en entorns d’impressió d’organitzacions; no consta cap víctima catalana.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "PaperCut NG/MF Security Bulletin (29 Dec 2026)",
+            "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+          },
+          {
+            "kind": "context",
+            "label": "PaperCut advance notice",
+            "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+          }
+        ]
+      }
+    ]
   }
 }
