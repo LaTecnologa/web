@@ -3317,6 +3317,30 @@
         ]
       }
     ],
-    "30": []
+    "30": [
+      {
+        "caseId": "dgt",
+        "news": "anunci",
+        "fact": "ciberatac",
+        "severity": 3,
+        "occurredOn": "2026-12-29",
+        "ai": "indicis",
+        "title": "La Guàrdia Civil deté a Barcelona el presumpte autor de l’atac a la DGT",
+        "summary": "La Guàrdia Civil informa de l’operació GRIDLOCK i diu que el detingut hauria fet servir una eina d’IA capaç d’automatitzar fases de l’atac. L’ús de la IA és un indici de la investigació, no una atribució definitiva d’altres atacs.",
+        "local": "Impacte directe a Barcelona: la seu electrònica, miDGT, matriculacions i canvis de titularitat van patir restriccions; els tràmits administratius es van ampliar mentre es recuperaven els serveis.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "Guàrdia Civil · operació GRIDLOCK",
+            "url": "https://web.guardiacivil.es/es/destacados/noticias/Detenido-en-Barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT/"
+          },
+          {
+            "kind": "context",
+            "label": "ARA · detenció per l’atac a la DGT",
+            "url": "https://www.ara.cat/societat/detingut-barcelona-presumpte-autor-ciberatac-paralitzat-dgt_1_5956832.html"
+          }
+        ]
+      }
+    ]
   }
 }
