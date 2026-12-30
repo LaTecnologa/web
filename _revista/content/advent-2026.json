@@ -3340,6 +3340,28 @@
             "url": "https://www.ara.cat/societat/detingut-barcelona-presumpte-autor-ciberatac-paralitzat-dgt_1_5956832.html"
           }
         ]
+      },
+      {
+        "caseId": "ui-tars-cve-2026-81735",
+        "news": "anunci",
+        "fact": "vulnerabilitat",
+        "severity": 4,
+        "occurredOn": "2026-12-30",
+        "title": "Exploten una fallada crítica d’un agent d’IA de ByteDance",
+        "summary": "Investigadors i mitjans de seguretat informen d’explotació de CVE-2026-81735 en UI-TARS: un servidor MCP podia quedar exposat sense autenticació. La correcció existeix al codi font, però el paquet publicat no l’havia incorporada.",
+        "local": "Impacte català no quantificat: pot afectar desenvolupadors i equips que hagin desplegat UI-TARS; no consta cap víctima catalana.",
+        "sources": [
+          {
+            "kind": "original",
+            "label": "GitHub Advisory Database · CVE-2026-81735",
+            "url": "https://github.com/advisories/GHSA-p68p-fq8j-3639"
+          },
+          {
+            "kind": "context",
+            "label": "SecurityWeek",
+            "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+          }
+        ]
       }
     ]
   }
